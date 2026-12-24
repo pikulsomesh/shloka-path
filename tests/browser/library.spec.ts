@@ -28,7 +28,7 @@ test('the Library holds every book, and leads straight to each way of using one'
   await expect(row(page, 'Viṣṇu Sahasranāma')).toContainText('A good first one')
   await expect(row(page, 'Lalitā Sahasranāma')).toContainText('Chanting ready')
   await expect(row(page, 'Daśāvatāra Stotram').getByRole('link', { name: /^Listen/ })).toHaveCount(0)
-  await expect(row(page, 'Padma Purāṇa')).toContainText('Meanings for some chapters')
+  await expect(row(page, 'Padma Purāṇa')).toContainText('With meanings')
   await row(page, 'Śrī Pañcāyudha Stotram').getByRole('link', { name: /^Listen/ }).click()
   await expect(title(page)).toHaveText('Listen')
   await expect(page.getByRole('region', { name: 'Now playing' })).toContainText('Śrī Pañcāyudha Stotram')

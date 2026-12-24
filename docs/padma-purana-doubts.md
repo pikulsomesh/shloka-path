@@ -1,0 +1,1795 @@
+# Padma Purāṇa: verses that are hard or look damaged in the source
+
+The Sanskrit text stands as the source has it. The English meanings were written by Claude on 23 December 2026 from the Sanskrit alone, without a published translation. No printed edition was compared, and no person has checked them.
+
+Each line names a verse by chapter and number. "Read as" gives the word the meaning follows, where the printed word looks like a typing mistake. "Uncertain" marks a verse whose meaning says in the app that its wording is uncertain. A printed edition would settle most of these.
+
+1767 verses in 668 chapters. The meanings of the Ekādaśī chapters 38, 39 and 41 to 63 of the Uttara Khaṇḍa were written earlier and have no list.
+
+## 1. Sṛṣṭi Khaṇḍa
+
+- **1.1**: read as oṃkārālaṅkṛtena, source has kārālaṅkṛtena
+- **1.35**: read as kṣatropajīvinaḥ, source has kṣetropajīvinaḥ
+- **1.37**: vāsavaṃ samapadyata taken as becoming the daughter of Vasu (Satyavatī)
+- **1.47**: niḥśeṣeṣu ca lokeṣu taken as "when nothing of the worlds was left"
+- **2.5**: uncertain. read as tannaptre and carṣaye, source has tadvaktre and cākṣuṣe
+- **2.12**: uncertain. brahmavṛkṣalaya is doubtful in the source
+- **2.36**: virūpākhya taken as virūpākṣa, a name of Śiva
+- **2.43**: uncertain. devena viprā viprāṇāṃ is unclear, viprāṇāṃ is left out of the meaning
+- **2.91**: uncertain. bījādibhirvṛtaḥ read in the sense of tvacā bījamivāvṛtam
+- **2.106**: read as avyaktānugraheṇa, source has vyaktānugrahaṇe
+- **3.25**: the source does not name Bhīṣma here, but 3.25+ addresses the sage and Pulastya answers in 3.26
+- **3.43**: uncertain
+- **3.45**: the sages are taken to speak 3.45 to 3.53, as the source names no speaker
+- **3.57**: the change of speaker is not marked, the words that follow fit only Brahmā speaking to Viṣṇu
+- **3.62**: read as mukhyā nagā yataścoktā, source has mukhyānāgāyataścoktā
+- **3.63**: read as taṃ dṛṣṭvāsādhakaṃ, source has taṃ dṛṣṭvā sādhakaṃ
+- **3.73**: śakti kept as printed, parallel texts have aśakti (inability)
+- **3.74**: the words tulanīya brahmāṇḍa purāṇam liṅga purāṇam are an editor's note and are left out
+- **3.75**: uncertain
+- **3.76**: dvitīyo taken as a mistake for vijñeyo, since 3.77 names the second creation
+- **3.87**: read as yuktātmanas, source has muktātmanas
+- **3.110**: read as audakāḥ, source has uṣṭrakāḥ
+- **3.127**: read as satyābhidhyāyinaḥ, source has satvābhidhyāyinaḥ
+- **3.138**: uncertain
+- **3.153**: read as kālasṛṣṭo'sau pāpabindur, source has cakālasṛṣṭosau papā bindur
+- **4.42**: uncertain
+- **4.86**: the source names only "own world" and Kailāsa, Vaikuṇṭha is supplied for Hari's own world
+- **4.90**: read as arpya, source has 'pya
+- **5.75**: uncertain
+- **6.25**: uncertain. the family of Dhara and Anila is confused in the source, translated as printed
+- **6.26**: uncertain
+- **6.46**: read as sāmyaṃ, source has sārthyaṃ
+- **6.60**: the source says thirteen but only twelve names stand in 6.59 and 6.60
+- **6.76**: the three groups are not clearly divided in the source
+- **7.14**: read as kathāṃ, source has kathaṃ
+- **7.36**: read as mumuhur, source has mumurhur
+- **7.76**: arātiketu taken as an epithet of Suvarman, it may be a second name
+- **7.87**: read as datto niścyavanaḥ stambhaḥ, source has dattogniścyavanastambhaḥ
+- **7.88**: uncertain
+- **7.97**: ten sons are announced, only eight names stand in 7.96
+- **7.102**: uncertain
+- **8.34**: uncertain
+- **8.46**: read as cakṣame manuḥ pūrvo na yamaḥ, source has na cakṣame manuḥ pūrvastadyamaḥ
+- **8.72**: read as srutitvāt, source has śrutitvāt
+- **8.162**: the verse seems to mean the Nala of Niṣadha who is son of Vīrasena and the Nala descended from Niṣadha
+- **9.8**: read as ghṛta, source has dhṛta
+- **9.42**: uncertain
+- **9.64**: read as śastāni, source has śastrāṇi
+- **9.106**: uncertain
+- **9.146**: read as darbhān kare, source has darbhānkare
+- **9.148**: read as saṃsravam, source has saṃśrayam
+- **10.19**: read as na bhoktavyaṃ, source has navaśrāddhena bhoktavyaṃ
+- **10.33**: uncertain
+- **10.114**: read as vyādhā (hunters), source has dāśā
+- **11.48**: uncertain
+- **11.78**: uncertain
+- **12.2**: read as anuttaraṃ, source has anantaraṃ
+- **12.5**: uncertain. read as umāpatiḥ sārdham umayā, source has vaṃśapatiḥ sārddhaṃ samaye
+- **12.15**: the source word śakti (power) gives no sense with the number, taken as a span of years
+- **12.25**: read as saha tena reme, source has sahate na reme
+- **12.96**: read as druhyum anuṃ, source has druhyamaṇaṃ
+- **13.36**: read as ātmānam (himself), source has kṛṣṇam
+- **13.40**: read as atha sā navame māsi, source has athasānavamemāsi run together
+- **13.44**: uncertain
+- **13.49**: read as tatas tu (then), source has andhas tu (blind)
+- **13.54**: other tellings make these two the sons of Āhuka by a princess of Kāśī; the source says duhitā (daughter)
+- **13.94**: uncertain
+- **13.121**: uncertain
+- **13.127**: uncertain
+- **13.129**: uncertain
+- **13.130**: uncertain
+- **13.219**: read as na santi, source has yena santi
+- **13.224**: read as rājyanyāse, source has rājanyās
+- **13.226**: read as asuragaṇā, source has suragaṇā
+- **13.366**: uncertain. phalānyarhanti kovidāḥ is taken as a mocking question. The parallel text in the Viṣṇu Purāṇa is likely "phalāyetyarbhakoditam" (a child's talk)
+- **13.386**: uncertain. anupañcāṅgakaṃ is unclear. It is taken as the fivefold Jain prayer
+- **13.397**: read as bhīṣma, source has bhīṣmā
+- **14.2**: read as vairaṃ, source has varaṃ
+- **14.22**: read as paśyato'tha, source has paśto'tha
+- **14.45**: read as hare 'nyajanmani, source has hare dyajanmani
+- **14.120**: uncertain. śiro nīrasya vākyāttu is corrupt. It is taken as words about the severed head
+- **14.129**: read as nārāyaṇo, source has nārāṇo
+- **14.171**: read as nānāgandharasair, source has nānāgadhaṃrasair
+- **14.196**: uncertain. svāṅgasphuṭita saṃskāraṃ is unclear
+- **15.53**: pāpā payanniva is taken as pāpānyapanayanniva, "as if taking evils away"
+- **15.150**: uncertain. yāvatkalpaṃ may be a place name marking a boundary rather than "as long as the kalpa"
+- **15.181**: uncertain. to 15.185 are terse and garbled Sāṅkhya technical verses. The renderings give the most likely sense
+- **15.201**: read as svacchandagamanālayaḥ, source has svañcchadagamanālayaḥ
+- **15.206**: uncertain. read as brahmākhyā, source has abrahmākhya
+- **15.296**: vedavedau is taken as vedaṃ vedau, "one Veda, two Vedas"
+- **15.307**: naśvaraiḥ samprayātasya is odd, perhaps nakharaiḥ, "one who goes about with long nails" as a false ascetic
+- **15.333**: read as makheṣvapi, source has māgheṣvapi
+- **15.337**: read as savaneṣvapi, source has vasaneṣvapi
+- **15.346**: uncertain. proṣitā gaṇāḥ is perhaps jyotiṣāṃ gaṇāḥ, "hosts of lights"
+- **15.354**: uncertain
+- **15.368**: kṛpaṇādiva is perhaps kuṇapādiva, "as if they were a corpse"
+- **15.380**: read as bhayotpādana, source has bhavotpādana
+- **15.382**: uncertain
+- **15.389**: uncertain
+- **16.32**: read as cānye'nalpacetasā, source has cānyenalpacetasā
+- **16.72**: read as cānye, source has cānte
+- **16.87**: read as āgatya varuṇo lokāt pakvaṃ cānnaṃ svato'pacat, source has āgatyavaruṇolokātpakvañcānnaṃsvatopacat
+- **16.130**: uncertain. read as varaṇe tvaṃ, source has varṇe tvāṃ
+- **16.147**: uncertain. vṛddhe kṣaṇaśatānāṃ is taken as "of my hundreds of long eyes", spoken by the many eyed Indra
+- **16.164**: read as prāhāsyārthe mayābale, prāha asya arthe mayā abale
+- **16.167**: read as manmathagocaram, source has manmanathacaram
+- **16.168**: read as tatprāptihetukadhiyā, source has tatprāptihetu ka dhiyā
+- **16.175**: uncertain
+- **16.177**: uncertain
+- **17.3**: read as brahmaṇā cāpi, source has brāhmaṇācāpi
+- **17.124**: pitrādattā could also be read pitrā adattā, not given by her father; 17.21 to 17.23 speak for consent
+- **17.133**: uncertain
+- **17.165**: read as sahāsā, smiling, source has tadāsā
+- **17.211**: read as citte, source has citre
+- **17.239**: read as śūdreṇa, source has rūdreṇa
+- **17.274**: read with nāśa understood: the verb kariṣyanti has no object that fits
+- **18.3**: uncertain
+- **18.39**: read as sarvaṃ taṃ or devaṃ taṃ, source has sar taṃ
+- **18.53**: read as vidyā mano 'ntarikṣaṃ, source has vidyāmānamantarikṣaṃ
+- **18.100**: read phāla as bhāla, forehead
+- **18.215**: read śālikām as rice; the form is unusual
+- **18.226**: read without the stray syllables na, na, na, naiva na and na that the source has inside the words
+- **18.236**: uncertain
+- **18.242**: read as saṅkalpaiḥ phalaṃ, source has saṅkalpairaphalaṃ
+- **18.247**: read as gacchati, source has yachati
+- **18.275**: read as pādapairapi tadvanam, source has pādapairapitadvanam
+- **18.469**: gaurī read as cows; it could also mean young girls
+- **19.15**: uncertain
+- **19.209**: read as 'kṛtavraṇaḥ (akṛtavraṇaḥ), source has kṛtavraṇaḥ
+- **19.238**: read as vai kuṇṭhitodayaṃ (two words), source has vaikuṇṭhitodayaṃ
+- **19.250**: the row runs on from 19.249, craving "nirupadravā" taken as unharmed by age
+- **19.297**: varṇasaṅge taken as attachment to caste, could also be letters or colours
+- **19.341+**: read as etāny apaśyanta (not seeing), source has etānyapaśyanta
+- **20.6**: read as saptamaṃ dvīpaṃ, source has samaṃ dvīpaṃ
+- **20.16**: read as mahīśa tava yoṣid iyaṃ, source has mahī śatavayoṣidiyaṃ
+- **20.37**: uncertain. kalpaṃ satvaṃ samāsādya is unclear
+- **20.72**: read as sāmagāyakāya or the like, source has sāmagāyanakaṃ
+- **20.96**: uncertain. ghṛtenānyaprado is unclear, perhaps a corruption of a phrase on giving sesame for three days
+- **20.124**: read as vitānakaṃ, source has vidhānakaṃ, and the world he goes to is not named in the verse
+- **20.128**: dattvāsita can also be split as the dark half
+- **20.136**: read as gaṇopeto (with twenty-one groups or generations), source has guṇopeto
+- **20.154**: read as prabhavāraṇi, source has prabhavoraṇi
+- **21.35**: uncertain. read as śūrpe, source has sūrye, and the row begins with the broken piece "pā cchitā"
+- **21.36**: read as śūrpamadhyasthāṃ, source has sūryamadhyastha
+- **21.37**: read as me, source has te
+- **21.38**: read as śūrpaṃ, source has sūryaṃ
+- **21.46**: source has nareśa, some divine address such as deveśa may be meant
+- **21.48**: read as śūrpaṃ, source has sūryaś
+- **21.71**: read as yathāśraddhaṃ, source has yathā śrāddhaṃ
+- **21.87**: read as ayane viṣuve puṇye, source has ayano vepuṇye
+- **21.93**: uncertain. second half (avasthānam athāmbareṇa ... anekaṃ) is unclear
+- **21.238**: sleeping is understood, the verse only has taking cow's urine and rising
+- **21.270**: read as tathaikāṃ gāṃ, source has tathaikāṅgāṃ
+- **21.286**: read as suvarṇāsyāḥ, source has suvarṇasya
+- **21.311**: source begins with a stray "vikāla", left out
+- **22.17**: uncertain. dharmārthaśāstrarahitāṃ yoniṃ prati is unclear
+- **22.27**: the two gods are not named, they could also be Love and Spring
+- **22.52**: uncertain. saptācalasaṃyutāni is unclear, seven grains with cloth may be meant
+- **22.57**: vartayenmānavaḥ phalam is loose, the sense of the last words is a guess
+- **22.58**: source has a stray "arghya" at the end of the first line, left out
+- **22.62**: read as yad umāyai, source has yadumāyā
+- **22.104**: uncertain. janmapauruṣam taken as birth as a man, a doubtful reading
+- **22.124**: the word vikāla before the line is taken as a stray repeat
+- **22.140**: read as harasya in sense, source has hareḥ (so also in 22.143 to 22.145)
+- **22.141**: read as mānadāya, source has mānadāyai
+- **22.160**: read as tadvad ikṣuphalair, source has tadvidikṣuphalair
+- **23.6**: read as trayoviṃśatimo, source has bhūyo viñśatimo
+- **23.8**: read as tasyānte, source has tasyāṃ te
+- **23.24**: read as vai kaṇṭham, source has vaikuṇṭham
+- **23.43**: uncertain. stho na stho na is garbled, perhaps sthāne sthāne
+- **23.50**: read as vitāna, source has pratāna
+- **23.66**: read as kṛtvā, source has dṛṣṭvā
+- **23.82**: uncertain. uttarāśritadāśānām is unclear, the sense follows the later story of the fishermen
+- **23.116**: read as namo ratyai, source has namāretyai
+- **23.135**: uncertain. read as sācārān aṣṭapañcāśad, source has sāvārā naṣṭapañcāśad
+- **23.138**: purā mayā is loose, taken as told now by Dālbhya
+- **24.36**: read as asuraḥ, source has suraḥ
+- **24.40**: uncertain. who is meant by vinindyamānena (scorned or scorning) in 24.39 is unclear
+- **25.12**: read as adharasampuṭe, source has dharasampuṭe
+- **25.29**: uncertain. vikarmayoginām is doubtful, taken with the sense of yogins
+- **25.34**: read as plakṣam eva, source has vṛkṣam eva
+- **27.18**: read as cāyasaḥ, source has vāyasaḥ
+- **27.39**: read as pūrvedyur, source has pūrve dyur
+- **27.48**: uncertain. read as punar māṃ (a mantra opening), source has punarmāyāṃ
+- **28.10**: read as śuklāmbaradharāṃ sauvarṇakṛtamekhalām (the cow of 28.11), source has plural masculine forms
+- **29.+**: only a stray chapter title in the source
+- **29.9**: read as niṣpāvājājidhānyakam, source has niṣpavāvaśśālidhānyakam
+- **29.20**: read as śivaṃ, source has śiro
+- **30.22**: uncertain
+- **30.26**: uncertain
+- **30.83**: a second negative is supplied, the source reads as if none dwelt there
+- **30.195**: uncertain
+- **30.200**: uncertain
+- **31.26**: read as uragair, source has tūragair
+- **31.113**: read as anyeṣu, source has atyeṣu
+- **32.10**: the pairs of opposites are pleasure and pain, heat and cold and the like
+- **32.17**: read as yena prāptāśca, source has ye naprāptāśca
+- **32.65**: the sense of dakṣiṇottarāḥ and the link of the two halves is not fully clear
+- **32.66**: read as śrāddhe nārhanti, source has śrāddhenārhanti
+- **32.83**: śrīphala, taken as the bel fruit, belongs with the likeness in 32.82
+- **32.85**: read as puṇyā puṇyajalopetā, source has puṇyāpuṇyajalopetā
+- **32.90**: gaurī taken as cow, but it may mean a young girl given in marriage
+- **32.104**: read as saritāṃ varām with prodgatāmbarāt, source has prodgatāṃ’barāt
+- **32.123**: the verse only says "a hundred other births", with its fruit understood
+- **32.143**: read as prācīnaṃ pravaraṃ smṛtam, source has smṛtat
+- **32.150**: sukuraṅgaruci may be a name or only "with the charm of a fair gazelle"
+- **33.11**: na varṇā varṇatāṃ vetti is taken as "makes no difference of class"
+- **33.23**: read as sarvato 'bhayā, source has sarvatobhayā
+- **33.39**: the source has "great king" in a father's speech to his son
+- **33.48**: the source has vinirmitam, "made", though Atri says his father Brahmā made the place
+- **33.90**: uncertain
+- **33.123**: read as sītayānīyatāṃ payaḥ, source has sītayānīya tāṃ payaḥ
+- **33.179**: uncertain
+- **34.4**: the grammar is loose: svāyambhuvo manuḥ stands in the nominative and it is not clear who was told to create
+- **34.63**: clashes with 34.58, where Gaurī holds the left hand
+- **34.76**: read as savyaṃ tvam āśrayeḥ sādhvi, source has tvamāyessādhvi
+- **34.77**: uncertain
+- **34.109**: uncertain
+- **34.110**: uncertain
+- **34.111**: uncertain
+- **34.183**: the address "Bhīṣma" stands inside Brahmā's speech to Śiva
+- **34.187**: uncertain
+- **34.195**: read as vimiśritam, source has vimiśritat
+- **34.206**: uncertain
+- **34.208**: uncertain
+- **34.219**: read as pitaraḥ putradātāraḥ, source has pitaraḥ putradātāraṃ
+- **34.231**: read as yastu icched (tad) gantum, the point of "forward and backward" is the order of visiting
+- **34.233**: daśakoṭisahasrāṇi is strictly ten crore thousands, or a hundred thousand million
+- **34.237**: brahmaputra vasupradam taken together, "of Brahmā, giving sons and wealth", though brahmaputra could be an address
+- **34.245**: read as hṛdayenāvadhārayet, source has hṛdaye nāvadhārayet
+- **34.328**: the words jñāna and gati standing alone are taken as notes in the source and left out
+- **34.330**: read as svalpāyāsena, source has svalyāyāsena
+- **34.336**: read as hemni, source has homni
+- **34.371**: the words of the Brahmin who receives the cow, after the giver's words in 34.370
+- **34.405**: read as pūtataras tv aham, source has pūtatarastvahaḥ
+- **35.8**: read as dānād eva gataḥ, source has dānadevagataḥ
+- **35.33**: sutavarṣasahasrāṇi: suta is unclear, perhaps śata
+- **35.48**: the count of the feet in 35.47 to 35.49 does not agree clearly in the source
+- **35.54**: read as sa tvaṃ, source has sattvaṃ
+- **35.76**: nihnute, "hides", is taken as giving up the limbs
+- **36.73**: viniṣkriyā is taken loosely as "the truth about" the lake
+- **36.102**: uncertain. loose construction, the sense of the second half is a best reading
+- **36.108**: uncertain. adhivāsitā taken as "weighted"
+- **36.123**: read as jagadvandya nṛpeṇa, address to Rāma
+- **37.59**: read as sānuṣu, source has mānuṣa
+- **37.67**: the ministers' and birds' speeches run on without speaker marks
+- **37.98**: uncertain. the description of the first human beings is a best reading
+- **37.112**: bahusrotaṃ taken as "having many streams"
+- **38.35**: the hundred years is put loosely, the verse says he sits there so long
+- **38.66**: caitrāśukla taken as the dark half, caitra-śukla (bright half) is possible
+- **38.95**: read as navam ambaram, source has navamaṃ varam
+- **38.115**: read as sarvaṃ kālakṛtaṃ, source has sarvaṅkālakṛtaṃ
+- **38.132**: uncertain. the count of pieces and yojanas is unclear
+- **38.178**: madhurā is the city of Mathurā
+- **39.59**: uncertain. bhūmiśākhā is obscure
+- **39.63**: uncertain. bhūti may also mean ash
+- **39.69**: read as ekārṇavajaleśāyī, source has ekārṇavajaleyāyī
+- **39.80**: the list names the Brahman priest a second time
+- **39.135**: uncertain
+- **39.149**: uncertain. the two verses do not construe cleanly together
+- **39.150**: uncertain
+- **40.35**: uncertain
+- **40.49**: babhāṣe is probably meant as babhāse, he shone
+- **40.53**: uncertain. the verse is broken, sense taken from the context
+- **40.62**: uncertain. read as pitāmahasamājñāto, source has pitāmahasamā jñāto
+- **40.71**: read as kratum, source has katum
+- **40.72**: uncertain
+- **40.77**: Sarasvatī is named twice in the list of five
+- **40.84**: only ten clear names are given for the eleven Rudras
+- **40.106**: uncertain. the second half is broken
+- **40.181**: read as roṣajaṃ, source has ropajaṃ
+- **41.65**: uncertain
+- **41.66**: read as aurveṇa, source has maurveṇa
+- **41.68**: read as aurvīṃ, source has maurvīṃ
+- **41.75**: read as gotrāyānyo, source has gotrā yā'nyo
+- **41.77**: uncertain
+- **41.180**: read as asurendreṇa, source has surendreṇa
+- **41.189**: read as svarbhānuḥ, source has surbhānuḥ
+- **41.235**: uncertain
+- **41.247**: read as sīmantoddharaṇaṃ, source has sīmantodvaraṇaṃ
+- **41.249**: uncertain
+- **41.254**: read as bāhunā, source has bahunā
+- **41.267**: read as cakre sa sāyudhān, source has cakreṇa sāyudhān
+- **41.277**: read as sa dyāṃ, source has sadyāṃ
+- **42.20**: read as pitāmahaḥ, source has pitāpahaḥ
+- **42.75**: uncertain
+- **43.8**: uncertain
+- **43.16**: uncertain
+- **43.17**: uncertain
+- **43.34**: uncertain
+- **43.42**: uncertain
+- **43.148**: uncertain
+- **43.153**: uncertain
+- **43.195**: uncertain
+- **43.215**: uncertain
+- **43.246**: read as hutāśanaṃ, source has bahunāśanaṃ
+- **43.250**: uncertain
+- **43.260**: uncertain
+- **43.306**: uncertain
+- **43.331**: uncertain
+- **43.344**: uncertain
+- **43.346**: uncertain
+- **43.349**: uncertain
+- **43.351**: uncertain
+- **43.367**: uncertain
+- **43.445**: read as svam āvāsam, source has na svamāvāsam
+- **43.494**: uncertain
+- **43.496**: uncertain
+- **43.497**: uncertain
+- **43.498**: uncertain
+- **43.502**: uncertain
+- **43.503**: uncertain
+- **43.507**: uncertain
+- **43.508**: uncertain
+- **43.515**: read as tamomayī, source has gomayī
+- **44.15**: uncertain
+- **44.57**: read as tu saṃsmṛtya, source has tvasaṃsmṛtya
+- **44.73**: Kusumāmohinī in 44.37 appears here as Kusumāmodinī, source has kusumāmodinaṃ
+- **44.77**: uncertain
+- **44.78**: sambhave prakrame caiva vicitrākhyā is unclear
+- **44.86**: uncertain. read as nirviśe, source has nirviṣaṃ bhavet
+- **44.90**: read as purā, source has puro
+- **44.111**: uncertain. viṣamabhaṅgaviṣaṅgamabhīṣito is unclear
+- **44.113**: read as svatanu, source has sutanu
+- **44.115**: uncertain. read as śumbhaniśumbha, source has niśumbhaniśumbha
+- **44.117**: uncertain. read as tvadabhidhāyini mayy abhayaṅkarāḥ, source has tvamabhidhāsyasi māmabhayaṅkarā
+- **44.118**: uncertain
+- **44.142**: the gloss follows the play on ku and māra implied by "for this very reason"
+- **44.146**: read as pākaśāsanaḥ, source has pāvakānalau
+- **44.189**: uncertain. kamalāśritaḥ is unclear, perhaps under the protection of lotus-born Brahmā
+- **44.191**: uncertain
+- **44.206**: the subject Tāraka is supplied, the source names no one
+- **45.28**: daityāśca among those who seek refuge is odd, perhaps ādityāśca was meant
+- **45.38**: read as klama, source has kṣamā
+- **45.55**: read as kakubha, source has kubha
+- **45.77**: read as vigatamṛtyavaḥ, source has vihitamṛtyavaḥ
+- **45.84**: read as divyena cakṣuṣā, source has divyena vapuṣā
+- **45.108**: read as yasyāpratihatā, source has yasyā pratihatā
+- **45.125**: ayogataścāpyacaradyogaṃ is unclear
+- **45.128**: read as sūryā divi samutthitāḥ, source has sūryādi visamutthitāḥ
+- **45.153**: read as mekalaprabhavaḥ, source has melakaprabhavaḥ
+- **46.52**: read as ye tvāṃ na stuvanti, source has ye tvāṃ stuvanti
+- **46.54**: uncertain
+- **46.55**: uncertain
+- **46.61**: uncertain
+- **46.66**: uncertain. the second line is badly damaged in the source, only its general sense is given
+- **46.88**: read as śaraṇasāra, source has āraṇasāra
+- **46.89**: uncertain
+- **46.130**: the words dvija and vipra stand alone in the source as stray glosses
+- **46.143**: uncertain
+- **47.19**: uncertain
+- **47.28**: anyā bhakṣyaṃ and bhakṣayānyatarāṃ are unclear, the general sense is given
+- **47.36**: read as brāhmaṇā niyamair, source has brāhmaṇāni yamair
+- **47.74**: uncertain. kartṝṇāṃ is unclear and left out
+- **47.131**: the vocative mātaḥ inside the quarrel is unclear and left out
+- **47.146**: uncertain
+- **48.52**: uncertain. koṭarai rūpajīvinaṃ gives no clear sense and is left out
+- **48.55**: read as tatra pāpe, source has tatrāpāpe
+- **48.59**: uncertain
+- **48.63**: read as apāpena, source has apānena
+- **48.74**: dhruvāṇāṃ is unclear in this list
+- **48.124**: uncertain
+- **48.134**: read as dehe na, source has dehena
+- **48.139**: uncertain. Probably how long the good of each food stays in the body, though the verse does not say so
+- **48.155**: uncertain. read as hi vṛṣāḥ, source has hyavṛṣāḥ
+- **48.157**: harikeśavau names the same god twice, perhaps Hara and Keśava was meant
+- **48.174**: uncertain. read as nauś ca, source has nārā ca
+- **48.191**: uncertain. gorathavatsake is unclear, taken as the calf of the cow
+- **49.32**: read as bhavet kuśamūle brahmā kuśamadhye tu keśavaḥ, source has bhavedbrahmā kuśamadhye tu keśavaḥ, which lacks some syllables
+- **49.38**: uncertain
+- **49.39**: read as nīlaṣaṇḍa, source has nīlapaṇḍa
+- **49.80**: read as phalāṅgo, source has phālaṅgo
+- **49.100**: The verse as printed lists a Brahmin and the teacher's wife among those to keep away from, probably meaning as objects of quarrel
+- **49.125**: The source has 'yaśasyaṃ with the negative; without it the south would bring fame
+- **50.108**: uncertain
+- **50.109**: uncertain
+- **50.162**: uncertain
+- **50.245**: uncertain. The seven brahmaputra may be rivers or sacred waters
+- **50.253**: uncertain
+- **50.265**: uncertain
+- **50.282**: uncertain
+- **50.295**: read as dūram, source has dūtam
+- **51.2**: uncertain
+- **51.7**: uncertain
+- **51.79**: uncertain
+- **52.73**: uncertain
+- **52.74**: uncertain
+- **52.95**: uncertain
+- **52.99**: uncertain. read as krītvā deyā, source has krītā devā
+- **53.11**: uncertain
+- **53.58**: uncertain
+- **53.67**: read as saṅkhyā te nāpi, source has saṅkhyā tenāpi
+- **53.74**: read as yena jānāti, source has ye na jānāti
+- **54.27**: uncertain. read as munis tatrāvadat taṃ, source has munistatrāvadattaṃ
+- **54.47**: uncertain. The verse has no verb for the evil that comes from the curse; 'cannot be undone' is supplied from what follows
+- **55.47**: the speaker is not named in the verse
+- **56.22**: uncertain
+- **57.20**: uncertain. the first half does not join on to the verses around it
+- **57.40**: uncertain
+- **59.20**: uncertain
+- **59.31**: read as sa yānasthaṃ, source has sayānasthaṃ
+- **59.63**: read as sūrasya, source has surasya
+- **59.93**: uncertain
+- **59.120**: uncertain. the first line is broken in the source ("tu varāhapurāṇam gaṇāntikā") and is left out
+- **60.9**: uncertain
+- **60.45**: uncertain
+- **60.75**: bali is taken as crows (balibhuj)
+- **60.91**: read as suciraṃ, source has sukhaṃ
+- **61.23**: the source calls the lord Vāsudeva here
+- **63.14**: read as sarvadevair nataiḥ, source has sarvadevairna taiḥ
+- **65.14**: uncertain
+- **65.47**: read as haniṣye, source has hariṣye
+- **65.65**: uncertain
+- **65.81**: read as cakraśūla, source has chatraśūla
+- **65.84**: read as dviradasthān, source has tridivasthā
+- **65.96**: uncertain
+- **65.120**: uncertain. read as surottamaḥ, source has surottamam
+- **67.2**: uncertain
+- **70.4**: uncertain. second half has no verb and no clear link to the speech
+- **71.21**: read as śakraśca raṇasaṃmukhe, source has śakraścaraṇasaṃmukhe
+- **72.4**: uncertain. vyavahārā kṛtasya is broken in the source
+- **72.26**: read as harim, source has hariḥ
+- **74.26**: read as gajaṃ sañjñām, source has gajaḥ sañjñām
+- **74.42**: read as mahānāgaṃ, source has mahānāṅgaṃ
+- **75.4**: uncertain. names of holds are garbled in the source
+- **75.9**: read as senānīścaiva, source has senānyaścaiva
+- **75.15**: read as sūrasya, source has śūrasya
+- **75.19**: read as sūrāṇāṃ, source has śūrāṇāṃ
+- **75.25**: uncertain. second line is garbled in the source
+- **75.47**: read as anyāṃ sṛṣṭiṃ, source has anya sṛṣṭiṃ
+- **75.58**: read as dānavādhipatiṃ, source has dānavādhipatiḥ
+- **75.66**: uncertain. vicakarṣa haran viṣṇur asṛgviplutavigrahaḥ is unclear as to who drags whom
+- **76.15**: uncertain. tārkṣyasyodvavanānāṃ gotravāsinām is unclear
+- **76.18**: uncertain. second line, agrajaḥ sahajaḥ sadṛṅ, is unclear
+- **76.39**: uncertain. śuno vigṛhya and raṇayodhināṃ are unclear in this setting
+- **76.49**: uncertain. both lines are badly garbled
+- **76.52**: uncertain. apunarbhava is taken as a hell without return, as in 76.82 to 76.92
+- **76.69**: read as ājyaṃ, source has rājyaṃ
+- **76.93**: read as tato'medhyaṃ, source has tato medhyaṃ
+- **76.96**: uncertain. the animal meant in the second line is not named
+- **76.114**: read as vidyāt teṣāṃ, source has vidyā teṣāṃ
+- **77.38**: read as guhapramodinī, source has gurupramodinī
+- **77.40**: ajanopāyabhāvena is taken as "by way of birth"
+- **77.84**: read as dvādaśamāsān, source has dvādaśīṃmāyāṃ
+- **77.91**: read as madhyamāṅguṣṭhābhyāṃ, source has madyāṅguṣṭhābhyāṃ
+- **78.6**: uncertain. ekena gāṇapatyasya has no clear construction
+- **78.9**: uncertain. prāṇādahatavaktreṇa is unclear
+- **78.37**: uncertain. raktākhyāye and the plural adjectives do not construe cleanly
+- **79.21**: uncertain. bāṇairjāyābhirālabhyam is unclear
+- **79.31**: read as pūtāḥ, source has pītāḥ
+- **80.24**: uncertain. read as bahuśrutāya, source has bahusutāya. The first line is also unclear
+- **81.10**: read as devā nāsya ca, source has devānasya ca
+- **81.20**: read as pārvatīdhavaḥ, source has pārvatīṃ dhavaḥ
+
+## 2. Bhūmi Khaṇḍa
+
+- **1.19**: añjanārtham taken as "to make manifest"
+- **1.23**: śivaśarmoparibhavaṃ is corrupt, taken as the first-born son
+- **1.32**: jarayā yukte taken with the father, as the reply in 1.34 shows
+- **1.40**: read as anyad evaṃ, source has anyadevaṃ
+- **3.13**: second half is garbled, bhavatyāś ca prajānām iha
+- **3.50**: read as pitṛmātṛpratārakam in the sense of carrying across
+- **4.7**: read as dhīrasya, source has ghorasya
+- **4.35**: reads as part of Śivaśarman's thoughts, which end in 4.46
+- **5.67**: read as sarvadaṃ, source has sarvade
+- **5.103**: read as mahāsurasya or mahāsuram "great god", source has mahāsuraḥ
+- **6.6**: yasyāḥ taken as Diti herself, whose sons these are
+- **6.16**: read as vane gajān yathā "elephants in the forest" or gatān anyān, source has gatānyathā
+- **7.23**: read as sandarśayāmy enān ābhāṣye, source has enānābhāṣye
+- **7.32**: read as itaḥ vraja, the "na" of the source left aside
+- **7.55**: read as tasyā bhāvena, source has tasyābhāvena
+- **7.71**: grammar is loose, icchanti with yūyam
+- **8.28**: śabalatva taken as greying
+- **8.33**: the contrast between the two is loosely worded
+- **8.54**: "lovely-faced one" is Kaśyapa's address to Diti slipping into the speech
+- **8.65**: read as yasmāt kāmā nivartante, source has yasmātkāmāni vartante
+- **8.102**: read as avikalpitaḥ, "without wavering"
+- **9.18+**: read as sadā dharmam, source runs the words together
+- **10.42**: the image is loosely worded, "oil" and "affection" are one word (sneha)
+- **10.43**: read as suraiḥ sārddham "with the gods", source has kṛtvāsuraiḥ
+- **11.18**: read as caurya "theft", source has śaurya
+- **11.30**: nyāsāpahāraka taken in the light of 11.33, where the wronged owner is reborn
+- **11.36**: rogī "sick" of the source is doubtful, perhaps rāgī or vāgmī
+- **11.41**: read without the "na", which goes against 11.37 and the sense
+- **12.23**: second half is loosely worded
+- **12.53**: the second of the two is named only in 12.58
+- **12.79**: read as nirmukto, "free", source has anirmukto
+- **12.90**: subhogāsaktarūpā read as "not attached", the compound allows both senses
+- **12.99**: bhāvabhāryā taken as "wife of Bhāva"
+- **12.104**: read as dayā te na pravartate, source has tena
+- **14.14**: taken as the Siddha's words, mayoktaṃ te could also be Sumanā's own
+- **14.30**: pāpiṣṭhaṃ naiva paśyeta taken as "no sinful being"
+- **18.32**: uncertain. the verb is missing; supplied from 17.53-54, where he hides the money from wife and sons
+- **19.34**: read as surāṇāṃ, source has surāraṇaṃ
+- **20.44**: read as suraiḥ, source has asuraiḥ (brahmāsuraiḥ)
+- **21.24**: read as upaimi, source has upaiti
+- **24.8**: mahācarvariko is an unclear word and is left out of the meaning; perhaps "in a great hide"
+- **24.11**: read as adityāḥ (of Aditi); could also be ditiḥ
+- **29.6**: the first half has no stated conclusion; the contrast "commits a sin" is supplied
+- **29.18**: read as śalyanti, source has chalyanti
+- **29.60**: uncertain
+- **29.61**: uncertain
+- **30.22**: read as sulobho, source has sulabho
+- **30.50**: lobhāt puṇyāt "through greed and merit" is odd and may be corrupt
+- **30.51**: kartāraṃ puṇyapāpanirīkṣaṇam is loosely construed in the source; the sense given is the likely one
+- **32.68**: read as viṣṇutejaḥsamaprabham, source has viṣṇuṃ tejaḥsamaprabham
+- **33.33**: the sense of the first line is loose: worry leads to the showing of illness and to hell
+- **34.32**: the source has "piturbhāvaḥ", father, where devotion to the husband (patyur) may be meant
+- **37.57**: the phrase "jalair jaladam uttamam" is loose, taken as: for water the cloud is best
+- **38.24**: uncertain
+- **39.68**: the second line is loose: "others enjoy his pleasures, pleasing to the mind, through merit"
+- **41.13**: savyaṃ taken as "right" because vāmaṃ, left, follows
+- **41.82**: the first line is loose; the negative is understood from "kadācana"
+- **43.33**: uncertain
+- **43.37**: uncertain. "devāriṃ" (enemy of the gods) is taken as the enemy of the demons, Viṣṇu, because of 43.36
+- **46.18**: read as mahāprabhe (address to the queen), source has mahāprabho
+- **49.42**: turībhūya is unclear, taken as "hastily", also in 49.45
+- **50.57**: read as me'dya, source has te'dya
+- **52.21**: read as jalayantreṇa, source has jalamantreṇa
+- **52.25**: read as valgulī, source has valgunī
+- **53.23**: uncertain
+- **53.66**: vocative "O king" stands in a speech to the woman messenger
+- **53.87**: uncertain
+- **53.103**: 53.101 to 53.103 taken together, with prājāpatya as the name of a worm
+- **54.23**: uncertain
+- **54.24**: uncertain
+- **55.9**: uncertain
+- **55.10**: the usual tale has another wife (Śāṇḍilī) stop the sun and her leper husband named Kauśika
+- **55.12**: read as aśvapateḥ suputrī and as daughter-in-law of Dyumatsena, source has suputraṃ and dyumatsenaputrī
+- **55.16**: uncertain
+- **55.23**: the friend addressed is not named, taken as Spring
+- **57.24**: read as sukalāgatā, source has sukulā gatā
+- **57.30**: read as nāryāḥ kāyaṃ, source has nāryāḥ kāryaṃ
+- **57.32**: second half is garbled, nārīrūpaṃ taken as the woman's side of the same process
+- **57.37**: read as sumāyudhaḥ for sumanāyudhaḥ, god armed with flowers
+- **58.30**: last half partly garbled, sense taken from the context
+- **61.60**: daśāraṇyaṃ is accusative, but Pippala has lived there, so taken as the place he leaves
+- **62.46**: vinirjite is unclear, taken of the world that has been dissolved
+- **62.52**: vocative "O king" stands in Sukarman's speech to Pippala
+- **63.15**: read as sarvadevāṃ yogayogī, source has sarvadeva yogayogī
+- **66.5**: mahātmanām taken loosely, perhaps "of great-souled beings"
+- **66.26**: uncertain
+- **66.27**: read as annasya, source has śāntasya
+- **66.57**: read as mūḍhaṃ, source has gūḍhaṃ
+- **66.63**: uncertain
+- **66.64**: uncertain
+- **66.76**: read as aśucibhāṇḍasya, source has śucibhāṅnasyānna
+- **66.115**: read as āmayāvyapi na priyam, source has āmayā vyapinapriyam
+- **66.145**: read as sā cānnauṣadhalepena, source has sacchāntauṣadhalepena
+- **66.159**: uncertain
+- **66.189**: uncertain
+- **66.196**: uncertain
+- **66.198**: grahapakṣiṇām and kleśamānāti kāyānām are unclear, sense is likely
+- **67.28**: uncertain
+- **67.41**: read as vikrīṇanti, source has vikrīḍanti
+- **67.42**: uncertain
+- **67.71**: abhāve svāminas taken as deserting them in want
+- **67.82**: pravrajyāgamitā yaiś ca taken as leading others into the wandering life
+- **68.14**: śraddhā teṣu sadā mama taken as faith being chief among the four
+- **69.5**: read as ahiṃsā kṣamā, source has tathā'hi sā kṣamā
+- **69.35**: read as īśabhāvānurūpataḥ, source has etadeśabhāvānurūpataḥ
+- **71.5**: uncertain
+- **71.6**: uncertain
+- **71.9**: uncertain
+- **71.12**: read as jagadveṣam in the sense of the world as its garb, and paśupāśavimokṣaṇam, source has paśupāśāvimokṣaṇam
+- **72.13**: uncertain
+- **72.23**: uncertain
+- **74.28**: read as prītyājitam (Ajita), source has prītyā jitaṃ
+- **77.36**: read as vīṇādaṇḍakarābalā, source has karāvilā
+- **77.102**: the object of "give" is not printed, taken as old age from the sense
+- **78.37**: uncertain
+- **78.44**: read as pacyante and ca raurave, source has prapakṣyante and carau rave
+- **78.47**: uncertain
+- **81.24**: uncertain
+- **81.32**: na taken as a question, since the next example has the deer caught
+- **81.44**: karmadā yadi vā loke is loosely built, sense is likely
+- **82.3**: uncertain
+- **83.60**: read as mandirair, source has madirair
+- **85.9**: read as andhakāraṃ, source has adhikāraṃ
+- **85.25**: read as sumahāliṅgaṃ, source has sumahāligaṃ
+- **86.52**: uncertain. sense of nivartate unclear
+- **86.63**: source names Sūta as speaker in the middle of the speech of Kuñjala
+- **86.74**: read as yat tat, source has yattapaḥ
+- **89.17**: read as rājan, source has rājñā
+- **90.33**: Caṇḍaka may stand for Daṇḍaka
+- **92.12**: read as arghatīrthas, source has ardhatīrthas
+- **94.13**: read as vidyā nidhanam, source has vidyāni dhanam
+- **94.26**: uncertain. source seems corrupt
+- **94.56**: read as pradānasya, source has pradhānasya
+- **96.22**: read as śraddadhānā, source has ādadānā
+- **96.48**: uncertain
+- **97.49**: read as kṣetrarūpāś, source has kṣatrarūpāś
+- **97.52**: uncertain
+- **97.108**: uncertain. construction of tatrāpatitvā māmaiva unclear
+- **98.31**: story inserted in the middle of the speech of Subāhu
+- **98.55**: read as sudhānidhānaṃ, source has kṣudhānidhānaṃ
+- **98.78**: uncertain. last line corrupt: kā ye viśvavikośaketam
+- **99.2**: read as pāpavibandhamuktau, source has pāpavibandhamāptau
+- **99.37**: uncertain. "stotre dāsyaṃ prayāsyati" has no clear subject
+- **101.2**: dvija may mean "Brahmin" or "bird" here; Kuñjala is the parrot living in the tree
+- **101.13**: "divyabhāvaiḥ" taken as heavenly beings
+- **101.15**: the source has "rājan" though the speaker addresses his father
+- **101.27**: read as himakṣīrasavarṇas, source has himakṣīrasuvarṇas
+- **101.47**: the source names Sūta, but these are plainly still Kapiñjala's words to his father
+- **102.1**: read as rodanaṃ, source has devanaṃ
+- **102.21**: uncertain. "jālānāṃ vanaiḥ" taken as thickets; perhaps the name of a tree is meant
+- **102.27**: read as pūjiteva sugandhibhiḥ, source has pūjite vasugandhibhiḥ
+- **102.46**: uncertain
+- **102.47**: the comparison "yathā tarūṇām" (as of trees) is unclear
+- **102.48**: uncertain
+- **102.54**: uncertain
+- **103.27**: read as tasyādhāreṇa, source has tasyā dhāreṇa
+- **103.60**: the city seems to have two names, Vaiḍūrya and Kāñcana
+- **103.89**: read as niyatā niyamānvitā, source has niyatāni yamānvitā
+- **103.95**: the text has her both on the Gaṅgā's bank and in the city Kāñcana
+- **103.105**: "elaputro" taken as son of Aila (Purūravas), as Āyu's descent requires
+- **104.5**: "rātrau divānvitaṃ" taken as at night, near day
+- **104.19**: read as rājñyāṃ, source has rājñāṃ
+- **105.1**: the verse has only "she"; "pituḥ" and what follows show that Huṇḍa's daughter is meant
+- **105.9**: the subject of "sthitaḥ" is not named; taken as Viṣṇu's power
+- **105.58**: uncertain. a play on na and huṣita; the sense of huṣita is unclear
+- **106.14**: read as sā devamānā (lamenting), source has sudevamānācca
+- **109.20**: the construction is loose; the sense is her doubt between fate and effort
+- **109.23**: read as nābhyūrdhvaṃ, source has sanābhyordhanaraḥ
+- **109.37**: the source has "rakṣayanti" without a clear subject
+- **109.41**: read as tapovane vasatyekas, source has tapovaneva satyekas
+- **110.13**: "mama māyāpacāritam" taken as wronging me by magic
+- **111.4**: the city was called Kāñcana before; Mahodaya may be an epithet, "greatly flourishing"
+- **113.4**: read as varānane, source has varāvane
+- **113.11**: read as yadasyāḥ in the sense "that of you", since Rambhā speaks to her
+- **113.27+**: read as tadarthe, source has tavārthe
+- **114.12**: the source has "tvayā" (by you), though the messenger is addressed; Huṇḍa is meant
+- **115.27**: "nidānaṃ" taken as nidhānaṃ, setting the arrow in place
+- **119.+**: this row is only a chapter title in the source
+- **119.18**: read as suhṛdyāni, source has sauhṛdyāni
+- **120.16**: "muṣitvaiva" taken as being hidden
+- **120.28**: the source has "dvija" though Nārada speaks to Kāmodā
+- **120.34**: uncertain
+- **120.43**: uncertain. read as buddhivad rohito (carried up by the mind), sense doubtful
+- **123.29**: the line gives no verb of telling, supplied from 'having heard' in 123.30
+- **125.22**: na sañcaret taken as 'should not come', though the next verses describe obstacles
+- **125.27**: ābrahmeṇa taken as the Vedic mantra beginning 'ā brahman'
+- **125.39**: uncertain. brahmākhyaṃ puṣkaram taken as a name of the Padma Purana
+- **125.45**: what is lost, and when, is not clear in the source
+
+## 3. Svarga Khaṇḍa
+
+- **2.29**: uncertain. svedajāṇḍa and the subject of the line are unclear
+- **3.46**: uncertain. read as viśvarūpāparimitā, source has viśvarūpātparamitā
+- **3.55**: read as nīlāt parataraṃ śvetaṃ, source has nīlotpaladharaṃ śvetaṃ
+- **3.63**: read as bhūtapatir, source has bhūtipatir
+- **3.73**: read as śraddheyā tu bubhūṣatā, source has śraddhe yā tu vibhūṣitā
+- **3.75**: uncertain. read as śaśasaṃsthitam, source has śaśisaṃsthitam
+- **4.4**: read as kecid vṛkṣā, source has kecidvṛtyā
+- **4.6**: read as niṣpaṅkā ca, source has niṣphalāśca
+- **4.21**: uncertain. pūrvānugāntakāḥ is obscure
+- **5.13**: read as aniṣpandā iṣṭagandhā, source has aniṣpannā naṣṭagandhā
+- **6.3**: read as vainyasya, source has vai nyasya
+- **6.22**: uncertain
+- **6.50**: read as sumallikāḥ, source has mumallikāḥ
+- **6.61**: read as sakṛdgṛhāḥ, source has sakṛghṛhāḥ
+- **7.13**: read as tejasālpena, source has tejasāndhena
+- **8.26**: 'honour it' is supplied, the line has no verb
+- **9.6**: śaradvīpe may stand for kuśadvīpe
+- **9.34**: read as vāmanairāvatāñjanāḥ, source has vāmanairāvatāṃ janāḥ
+- **10.8**: read as vedān, source has devān
+- **11.11**: read as laghvāhāro, source has 'labdhāhāro
+- **11.18**: read as tīrthānyanabhigamya, source has tīrthābhigamanena
+- **13.11**: janeśvare is probably jaleśvare
+- **14.10**: read as deva tvaṃ hi, source has devatvaṃ hi
+- **14.32**: uncertain. read as tāpam (suffering), source has tāpasāḥ
+- **15.3**: read as gāṇḍīvaṃ, source has gāṃ gā ḍīvaṃ
+- **15.34**: uncertain
+- **15.38**: uncertain. read as upālabhyā (blameworthy), source has upalabhyā
+- **15.58**: uncertain. the hymn 15.56 to 15.60 is damaged in the source, sense only approximate
+- **15.59**: uncertain
+- **15.60**: uncertain
+- **17.13**: read as avāpnuyāt, source has avāpnuyām
+- **18.12**: uncertain
+- **18.46**: read as mṛttikāṃ, source has śuktikāṃ
+- **18.87**: "mama tīrtha" is taken as printed, though the name may be Yamatīrtha
+- **18.108**: uncertain. the names of those burned along with Kāmadeva are unclear in the source
+- **20.1**: the source has paśyati "sees"; "na paśyati" (does not see hell) may be meant
+- **20.24**: read as pakṣiṇāṃ, source has dakṣiṇaṃ
+- **20.75**: uncertain. cakradhvaje may stand for śakradhvaje, the raising of Indra's banner
+- **21.14**: uncertain
+- **22.9**: brahmasūr iva is unclear
+- **25.26**: read as harṣeṇa, source has varṣeṇa
+- **26.23**: read as saṃmite and āhṛte, source has saṃsmṛte and āhūte
+- **26.48**: the source prints an editor's list of variant names here (kanyā, koṭyā, kotyā, konyā), left out of the meaning
+- **26.56**: uncertain. daṇḍenaikam is unclear and is left out
+- **26.93**: read as sthalīṃ tasya, source has sthaladyaṃ tasya
+- **27.93**: the second Sarasvatī is as printed; Dṛṣadvatī may be meant
+- **28.9**: uncertain. read as ṣaṭsu śamyānipāteṣu, source has ṣaḍguṇaṃ yannipāteṣu
+- **30.36**: read as pāśair, source has pāpair
+- **31.29**: mādampreta- is unclear in the source, taken as the river of the dead
+- **31.36**: read as lokadvaye na and ye na, source has lokadvayena and yena
+- **31.48**: read as ye nārohanti, source has yenārohanti
+- **31.57**: puṃskīṭādiṣu is unclear, taken as worms and the like
+- **31.71**: kinnarakaṃ vrajet is taken as "leads to hell"
+- **31.85**: uncertain
+- **31.106**: uncertain. the first half as printed is unclear
+- **31.178**: read as dhyānadṛṣṭyā, source has dhyānaṃ dṛṣṭvā
+- **31.188**: read as pṛthvīṃ te, source has pṛthvadyante
+- **31.189**: arthamātraṃ taken as "for even the least purpose"; sense not certain
+- **33.12**: the verse has no verb; "are in it" supplied
+- **33.13**: read as tanna (tan na), source has tatra
+- **33.24**: read as aprabuddhā, source has apravṛddhā
+- **33.47**: read as eva hi vimuktaye, source has hyavimuktaye
+- **35.21**: read as mayā devā, source has mahādevā
+- **35.32**: read as divi devasaṅghā, source has videvasaṅghā
+- **35.44**: read as haram, source has harim
+- **37.10**: sthātum taken as "to set up"
+- **38.23**: read as prāśnīta puruṣaḥ, source has prāgagnipuruṣaḥ
+- **39.1**: read as saṃvedyaṃ, source has sa vidyān
+- **39.19**: read as pāṇḍyeṣu, source has bhāṇḍeṣu
+- **39.78**: read as satkṛtā, source has tatkathā
+- **39.88**: read as magadheṣu, source has madhyageṣu
+- **39.95**: read as śiṣyasya, source has śiṣṭasya
+- **39.96**: read as maharṣīṇām, source has mahīśīrṣam
+- **41.3**: read as yac chreṣṭhaṃ, source has nātheṣṭaṃ
+- **41.4**: uncertain. dharmakī is unclear and left untranslated
+- **42.16**: read as tīrthe na, source has tīrthena
+- **43.25**: read as sattvasthasya, source has sadutthasya
+- **43.26**: read as na te, source has tena
+- **43.50**: sindhvā taken as "the sea"
+- **45.5**: read as pradānena, source has pradhānena
+- **46.6**: read as narasyāśraddadhānasya, source has narasya śraddadhānasya
+- **46.15**: read as tīrtharājaḥ, source has tīrtharājasya
+- **48.4**: nādhyeti rendered "does not take up"; sense not certain
+- **48.7**: uncertain
+- **51.16**: read as japye, source has tapye
+- **51.28**: uncertain
+- **51.59**: read as patitādivivarjitam, source has patitā divi varjitam
+- **52.7**: read as nīvīṃ and vārdraṃ, source has nīladyaṃ and vārtaṃ
+- **52.10**: read as jalastho, source has upānastho
+- **52.23**: read as talena vā, source has tanavā
+- **52.28**: read as aśucir, source has śucir
+- **53.1**: read as adhyayanaṃ, source has adhyāpanaṃ
+- **53.16**: read as śuktaṃ, source has śuktiṃ
+- **53.28**: read as śreyaḥsu guruvad, source has śreyaḥ svaguruvad
+- **53.40**: read as śakto'nnado'mbudaḥ, source has śaktonnadombudaḥ. The verse says ten but names nine
+- **53.41**: source has kṛtakaṇṭhaḥ, perhaps kṛtajñaḥ, grateful, was meant
+- **53.44**: read as pāvitaḥ, source has pāvakaḥ
+- **54.29**: literally, pity in one's own pains and friendship in the pains of others
+- **54.32**: read as yathābhūtāpramādaṃ, source has yathā bhūtā pramādaṃ
+- **55.10**: read as dharmavidbhiḥ, source has dharmādibhiḥ
+- **55.17**: read as kuvivāhaiḥ, source has kuvicāraiḥ
+- **55.25**: read as antyāvasāyibhiḥ, source has anyairjāyāvasāyibhiḥ
+- **55.44**: read as nopasṛṣṭaṃ, source has nopaspṛṣṭaṃ
+- **55.50**: the object of stepping over is not named in the source, perhaps urine
+- **55.55**: uncertain
+- **55.67**: read as na bālātapam, source has nābālātapam
+- **55.75**: read as anyad, source has arhaṃ
+- **55.79**: vṛkṣam as printed, but a well that one should not climb into or look into may be meant
+- **56.4**: read as nartakānnaṃ, source has vartakānnaṃ
+- **56.13**: read literally as vidvatprajanana; viddhaprajanana, a mutilated man, may have been meant
+- **56.16**: read as ārdhikaḥ kulamitraṃ ca gopālo vāhanāpitau, source has arddhakā kulaṃ mitraṃ
+- **56.17**: read as kumbhakāraḥ, source has kumbhakaḥ
+- **56.18**: read as datvā svalpapaṇaṃ, source has dṛṣṭvā svalpaguṇaṃ
+- **56.22**: made only for oneself is supplied from the known rule
+- **56.26**: read as sahṛllekhaṃ, source has suhṛtkledaṃ
+- **57.29**: read as tasya nāsti punarbhavaḥ, source has tasyāsti punarbhavaḥ
+- **57.37**: read as brāhmaṇālābhe, source has brāhmaṇā lābhe
+- **57.61**: read as asadbhyo, unworthy, source has paścātsadbhyo
+- **58.24**: read as vartayet, source has varjayet
+- **59.13**: read as vaktavyaṃ, source has vartavyaṃ
+- **59.25**: read as bhasmacchannatanūruhaḥ, source has tasmiñchannatanūruhaḥ
+- **59.29**: uncertain
+- **60.20**: uncertain. read as gaganaṃ, source has gamanaṃ
+- **60.21**: read as tathaivopavratāni, source has tathaivāyaṃ vratāni
+- **61.45**: read as anādyavyaktaṃ, source has manāvyaktaṃ
+- **61.70**: read as lokanistārakāriṇī, source has lokavistārakāriṇī
+- **61.76**: uncertain
+- **62.15**: read as sarve vedās, source has sarveve dās
+
+## 4. Brahma Khaṇḍa
+
+- **1.9**: yāti tyaktvā na: read as he does not go away leaving that place
+- **2.12**: read as mahattamaḥ, great darkness, source has mahattamam
+- **2.30**: read as pūjyo gatainasaḥ, source has pūjyoyamenasaḥ
+- **4.21**: source has sitāṣṭamī, the bright eighth, though the dark eighth is meant for Kṛṣṇa's birth
+- **5.20**: read as govadhaṃ, source has godhanaṃ
+- **6.12**: uncertain
+- **6.19**: read as bhīmadarśinaḥ, source has bhīmavarṣiṇaḥ
+- **6.28**: read as pṛcchataḥ, source has pṛcchata
+- **7.42**: read as rājānandamanā, source has rājānaṃ damanā
+- **9.5**: read as kurutānādaram, source has kurutamādaram
+- **9.8**: read as viṣabhogy, that is snakes, for the source viṣabhoga
+- **9.12**: śubhānvitā, "with good fortune", is odd for Misfortune and may stand for aśubhānvitā
+- **9.18**: read as kalambukaṃ, source has kalaṃ bukaṃ
+- **11.11**: uncertain
+- **11.40**: uncertain
+- **11.50**: uncertain
+- **11.71**: read as gṛhāt tataḥ, source has gṛhāgataḥ
+- **11.74**: uncertain
+- **12.35**: read as pathi, source has pathya
+- **12.47**: read as śaṅkitamanāḥ, "with troubled mind", though aśaṅkitamanāḥ, "with untroubled mind", is also possible
+- **13.27**: kamalāsanaḥ, "seated on the lotus", is an epithet of Brahmā but here stands beside the epithets of Viṣṇu
+- **13.59**: read as janmany atra, source has janmanyatra
+- **13.64**: seems to contradict 13.61, which allows this Eighth even without the star
+- **13.76**: read as svaḥkanyā, source has śvaḥkanyā
+- **14.23**: read as atithe, source has notithe or otithe
+- **15.9**: read as madantikaṃ, source has madanti kaṃ
+- **15.11**: uncertain. read as dahati, source has dohati
+- **18.17**: uncertain
+- **19.1**: The source gives the whole verse to Śaunaka, but the last words, "I shall tell it", fit only Sūta
+- **19.20**: uncertain
+- **19.23**: The verse names three, three and three days, and "unasked" is taken here as a period of its own, as is usual for this vow
+- **22.31**: uncertain
+- **23.11**: read as niṣprāśya, source has niṣprāpya
+- **23.22**: read as kulād aram, source has kulādaram
+- **24.51**: read as rakṣanti, source has raṇanti
+- **25.11**: uncertain
+- **25.16**: The opening words "kahīṃ śivasya" look like a stray note to 25.15, "somewhere the reading is śivasya", and are left out
+- **26.2**: read as kiṃ karaṃ, source has kiṅkaraṃ
+- **26.7**: uncertain
+- **26.13**: uncertain
+- **26.27**: read as śūdras tvam or the like, source has śūdrāya
+- **26.41**: uncertain
+
+## 5. Pātāla Khaṇḍa
+
+- **1.15**: read as nirmalīmasā(m) = malīmasām, source has nirmalīmasām
+- **3.32**: prāpur taken loosely as gods attaining the sight; "longed to win" could be "attained"
+- **3.34**: uncertain. proṣitāṅgena is unclear and left out
+- **4.11**: read as na viveda, source has na niveda
+- **5.9**: read as amṛtasudhā, source has mṛtasudhā
+- **5.33**: read as kulānyeva kulīnāni varṇānāṃ na dhanāni ca, source has kulīnānāṃ varṇānāṃ nādhanāni
+- **5.41**: uncertain
+- **6.32**: read as nidhānaṃ, source has vidhānaṃ; mama taken with sapatnyā
+- **6.39**: read as laṅkā kā kintu, source has kālaṃ kā kintu
+- **6.41**: read as duṣkaraiḥ, source has duṣkṛtaiḥ
+- **6.42**: uncertain. the verse has yadi ... cet without a negative; the sense of an oath requires one
+- **8.2**: aśru read as āśu/adverbial; Agastya touches and speaks
+- **9.50**: the verb is supplied from the next verse
+- **9.57**: read as dadhi vā, source has dadhino; divodgatasāra taken loosely
+- **9.61**: uncertain
+- **10.13**: read as kṣībāś ca te, source has kṣībāṇaste
+- **10.17**: uncertain. the compound of the horse's marks is corrupt; sense only
+- **11.21**: nava read as nine, although the list that follows names six; it could also mean fresh or young
+- **11.24**: mama bāhubhir read as mahābāhubhir
+- **11.63**: uncertain. sanakena is unclear; the elder brother is taken to be Lakṣmaṇa
+- **12.54**: only half the verse is in the source; the verb is supplied
+- **12.55**: read as prajāyate, source has prajāpate
+- **13.30**: read as caraṇāraṇam = caraṇau śaraṇam, source has caraṇāraṇam
+- **13.47**: read as sumadaṃ śobhayānvitam, source has sumadaṃśo bhayānvitam
+- **14.14**: plays on the word hari (Viṣṇu, horse, monkey); the assignment of senses is a guess
+- **14.16**: read as hatāśeṣāmaṅgalaṃ, source has hatāśeṣā maṅgalaṃ
+- **14.22**: uncertain. the noun for the feminine adjective is missing; "hermitage" supplied
+- **14.42**: read as mayānṛtavacobhītyā, source has mayānṛtaṃ vacobhītyā
+- **15.40**: read as śivajalāśayam = holy lake; praveśa of the lake as in the parallel passage
+- **15.54**: read as surasane, source has suravane
+- **17.31**: uncertain. antarikṣabhujaḥ taken literally as eating in the open air
+- **18.13**: read as dadarśāsau, source has dadarśāhaṃ
+- **19.27**: samabhāga taken as an even half share
+- **19.42**: satyanāmadhṛk taken as his name Satya, though it may mean true to his name
+- **20.14**: read as vipāvanāḥ (impure), source has vipāvanīḥ
+- **20.23**: read as striyā, source has citstriyā
+- **20.35**: read as āyuḥ, source has nāyuḥ
+- **20.40**: read as dhṛtaṃ mudaṃ ca tat, source has dhṛtamudaṃ ca tā
+- **22.19**: aparājite taken as rājite, adorned
+- **23.22**: read as mahārājñaḥ, source has mahārājaḥ
+- **24.55**: read as sa tv ākulitacetasko, source has satvākulitacetasko
+- **26.58**: the verse does not name the catcher, Suketu is taken from 26.59
+- **28.75**: read as yajñe'tipuṇyade, source has yajñeti puṇyade
+- **30.73**: read as ājanma, source has yadā janma
+- **31.10**: read as 'sukhaṃ (sorrow), source has sukhaṃ
+- **34.3**: read as mā yāntu, source has māyāṃ tu
+- **34.64**: read as svaḥpurī, source has svapurī
+- **35.71**: the vocative mahārāja is odd, since Lomaśa speaks to a Brahmin
+- **36.91**: read as ko vā narādhipaḥ, source has ko vānarādhipaḥ
+- **36.92**: read as yāntu, source has yāṃ tu
+- **39.29**: read as yātv eṣa, source has yā tveṣa
+- **40.26**: read as ripuvāra (as in 40.40), source has ripuvīra
+- **42.17**: read as hṛdaye na, source has hṛdayena
+- **42.26**: read as bāla mā yāhi, source has bālamāyāhi
+- **43.25**: read as samādade, source has samādiśat
+- **44.38**: read as yāmi in the sense of coming back; the verse literally has "do not go to Mount Droṇa"
+- **44.67**: read as mā yāntu, source has māyāṃ tu
+- **45.43**: read as vīramaṇir, source has vīramatir
+- **46.37**: read as caraṇāmbujam, source has caraṇodajam
+- **47.29**: muktapatralatottamaḥ is unclear, rendered loosely as leaves and fine creepers
+- **48.24**: read as vṛṣalīṃ yaḥ, source has vṛṣaladyaṃ yaḥ
+- **48.49**: tundīvarī is unclear, taken as having a swollen belly
+- **48.67**: read as yo vāvamanyeta, source has yo nāvamanyeta
+- **50.56**: uncertain
+- **50.57**: read as asiṃ, source has asmi
+- **51.16**: read as sutāpena, source has asutāpena
+- **52.43**: read as sa bhāratinā (Bharata's son), source has sabhārataiḥ
+- **54.8**: the name Daśaratha is supplied, the verse has only guruḥ
+- **56.26**: prabho may be the spy addressing Rāma, taken here as part of the washerman's words to his mother
+- **58.62**: read as cāvāhayat (drove), source has cāhvayat
+- **59.6**: uncertain. saralāḥ does not fit in a list of beasts, perhaps tarakṣāḥ (hyenas), left untranslated
+- **59.27**: the name Vasiṣṭha is supplied, the verse has only tapasāṃ nidheḥ
+- **61.33**: uncertain. purāriḥ purabhid both mean Śiva, the comparison is unclear
+- **61.42**: read as cāpamukto, source has saśaraścāpamukto (sa śaraś cāpamukto)
+- **62.5**: read as vaidehītanujaḥ, source has vai dehatanujā
+- **63.13**: read as rāmatyāgāsukhaṃ "sorrow of Rāma's abandoning", taken as tyāga + asukha
+- **63.65**: read as sa nagopalān, source has sanagopalān
+- **64.12**: read as yāminīm in the sense of Yama's realm, source has yāminīm
+- **64.73**: read as kaṇvasyāśramake vāhaṃ, source has āśramakevāhaṃ. It alludes to Bharata, son of Śakuntalā
+- **66.19**: read as bālāv ānināya, source has bālā vā nināya. vibhāvarī may also mean "night"
+- **66.51**: uncertain
+- **66.57**: read as Sumantra, source has sumitra
+- **66.85**: uncertain
+- **66.130**: read as śālabhañjīva citritā, source has śālabhaṃ jīvacitritā
+- **66.134**: read as mahān anayo 'nena, source has mahānayonena
+- **69.23**: uncertain
+- **69.29**: uncertain
+- **69.38**: read as svadhāma mādhava, source has svadhāmādhāva
+- **69.100**: uncertain
+- **70.6**: no name is given for the south-west, it probably belongs to Candrāvatī in 70.7
+- **70.18**: uncertain
+- **70.25**: read as kṣaratpayobhir govṛndair, source has kṣaratyayobhirgovindair
+- **70.38**: pravīra is taken loosely as an address, the source is unclear
+- **70.56**: uncertain. "arddhayugmākṣaro manuḥ" is obscure, number of syllables unclear
+- **70.62**: read as śaṅkha, source has śukha
+- **71.3**: read as viśeṣeṇa, source has viśeṣaṇa
+- **71.7**: read as kuntalāvali, source has kuntalāvani
+- **71.51**: uncertain. "rajaḥsambandhikalikā śaktis tatvātiśobhane" construed loosely
+- **71.53**: read as kā tvam, source has kā tvayā
+- **72.6**: read as sunandanāmnaḥ, source has sunanda nāma
+- **72.15**: uncertain. coded description of seed syllables, rendered word by word
+- **72.42**: read as bahudehena, source has bahudevena
+- **72.46**: uncertain. syntax of the verse is broken, sense approximate
+- **72.49**: read as kṛṣṇamūrtiṃ, source has kaṣṇamūrtiṃ
+- **72.62**: read as daśākṣaram, source has tadaśākṣaram
+- **72.65**: "dharmakṛtāni" odd, taken literally
+- **72.78**: read as ekā nidrāyamāṇākṣī, source has ekānidrā yamāṇākṣī
+- **72.90**: uncertain. "batamāyeṣu yojayan" corrupt, perhaps coded mantra syllables
+- **72.91**: uncertain
+- **72.108**: uncertain. "svaśarīrāsanāgatam" unclear, perhaps "come near your body and seat"
+- **72.116**: read as ca kāraya, source has cakāra ya
+- **72.122**: uncertain. "muktvā harivicārakam" literally "leaving thought of Hari", sense supplied
+- **72.133**: uncertain. coded description of seed syllables
+- **73.35**: construed loosely, source "sākṣādyamunayā tanum"
+- **73.36**: read as śṛṇu taṃ vipra, source has śṛṇutaṃ vipraṃ
+- **73.47**: uncertain. grammar doubtful, "mathurāvāsinaḥ ye tu doṣān paśyanti" may mean residents who see faults
+- **74.40**: uncertain. coded mantra, "hakārārddhaparā dvīpā dvitīyā viśvabhūṣitā" unclear
+- **74.44**: read as vartmanā, source has varmaṇā
+- **74.58**: "madhumādhvīkapānaṃ yannāmnā malayanirjharaḥ" construed loosely
+- **74.72**: read as sā vyalokayat, source has savyalokayat
+- **74.111**: read as ratisarvasvā, source has carati sarvasva
+- **74.164**: read as puro vai sarasātmanaḥ, source has purovāsurasātmanaḥ
+- **74.170**: read as savyāpasavyasaṃsthitau, source has sa vyāpasavyasaṃsthitau
+- **74.182**: read as ūru, source has madūra
+- **74.199+**: "tathā cāsmai kathane" construed as "in telling it"
+- **75.18**: read as manavas, plural of manu "mantra"
+- **75.21+**: read as procyatām, source has procya tāṃ
+- **75.47**: syntax of "samācārasaṅketaṃ lalitā vatsa" unclear
+- **76.8**: read as uvāsa, source has uvāca
+- **76.9**: read as āsīt, source has asīt
+- **77.17**: "dhātrānukāraṇāt" construed loosely
+- **77.20**: "eight friends" supplied for a bare list of eight names, source has rādhiṅkā for rādhikā
+- **77.24**: uncertain. "rādhā varaṇā" unclear
+- **77.54**: "aṣṭapañcakakaiśoraṃ" not rendered separately, sense doubtful
+- **78.37**: uncertain. read as asitaḥ, source has ayositaḥ
+- **78.45**: read as prāsāde, source has prasāde
+- **79.1**: read as bhāvanena, source has bhavanena
+- **79.43**: read as pṛṣṭhīkṛtyāsanaṃ, source has spaṣṭīkṛtyāśanaṃ
+- **79.48**: uncertain. "khādayenmāṃsamuccaran" corrupt, perhaps names Śiva as the eater
+- **79.53**: read as sitāsvinnaṃ, white and unsteamed
+- **79.54**: read as kalāya "peas", source has kalāpa
+- **80.12**: read as puṇḍarīkākṣaṃ, source has puṇḍīkākṣaṃ
+- **80.13**: uncertain. "sragākṛtim" unclear, perhaps an image of the footprints
+- **80.28**: "mahādhvānanyastapātakasañcaye" may refer to the great sound of the bell
+- **80.54**: uncertain. "pūrve pūrve tu vātasthe" unclear
+- **80.59**: read as ghṛṣṭaṃ, source has dhṛṣṭaṃ
+- **80.62**: construed loosely, "vṛndāvanaṃ" may mean a tulsi grove
+- **80.64**: "aṣṭādaśaghṛtena" unclear
+- **81.14**: read as vallabhāntaṃ, source has vallabhāṃ taṃ
+- **81.15**: last sentence added to make the mantra words clear
+- **81.20**: read as ābhīrā yavanāḥ, source has ābhīrāya vanāḥ
+- **82.5**: the source has "māṃ guruṃ", literally "me, the teacher", taken here as any true teacher because the next verses define one
+- **82.31**: read as netrāntena, source has netrānte na
+- **82.72**: the source also has the address "nārada", which does not fit in Kṛṣṇa's words to Śiva and is left out
+- **82.83**: read as sevate'nanyabhāvena, source has sevatenanyabhāvena
+- **83.6**: read as parakīyābhimāninyaḥ, source has karakīyābhimāninyaḥ
+- **83.43**: read as netrāntena, source has netrānte nāpitaṃ gaṇam
+- **83.82**: read as muralīṃ, source has muraladyaṃ
+- **83.101**: read as śayyāniketanam, source has sakhyāniketanam
+- **84.13**: read as svayambhuvam, source has svayaṃ bhuvam
+- **84.34**: the source has "vīro", read as an address to the king and left out as unclear
+- **84.42**: read as akalkatā, source has akalpatā
+- **85.20**: uncertain. kāmitvam and the relation of the clauses are unclear
+- **85.39**: read as sādhupuruṣaiḥ, source has sādhupuruṣaḥ
+- **85.61**: read as poto hi, source has gatohi
+- **86.34**: the reference to Yama's secret words is compressed in the source
+- **87.18**: read as mūtroccāraṃ, source has mantroccāraṃ (compare 92.15)
+- **87.56**: "kuḍyaṃ" (wall) makes no sense in the list, taken as a word for the false or deceitful
+- **87.57**: read as adharmaḥ, source has dharmaṃ, and ṛtuḥ, source has kratu
+- **87.62**: read as yāti ("goes") for the unclear "nacet"
+- **88.11**: the address "mahīpate" (king) belongs to the outer story told to Ambarīṣa
+- **88.12**: read as ripuvat, source has putratve
+- **88.25**: the first half is unclear in the source, "gṛhītamāyayaikena"
+- **88.26**: read as dhārayāmi, source has rādhayāmi
+- **89.21**: read as yogīndraḥ, source has yogīndra
+- **89.62**: "praveśaṃ citravarṇānāṃ" is unclear, literally "entry of those of varied colours"
+- **90.17**: "dayayādhipam" is unclear, taken as "with compassion"
+- **90.18**: read as sabhāryātanayo, source has sabhāryā tanayo
+- **90.48**: uncertain. the grammar is broken in the source, compare 86.34
+- **92.6**: read as dharāmaratvam ("state of a god on earth"), source has sa rāmatattvam
+- **92.9**: read as yadavasthitam, source has yadavāpi tam (compare 87.12)
+- **92.23**: "śapanahā sahasram" is unclear, compare 87.23, which has "a thousand dreadful sins"
+- **92.32**: read as na phalaṃ, source has tena phalaṃ (compare 87.31)
+- **92.38**: the source has the stray words "dra padmapurāṇa" at the start of this verse
+- **92.44**: the source has the singular "the Brahmin said", while the verses speak of several
+- **92.46**: the source has "rajasvalāyāṃ"; the rule may have meant "not yet" (arajasvalāyām)
+- **92.67**: read as dharmajanadveṣakarī, source has dhūrtādharmajana, which can also be read "unrighteous people"
+- **92.69**: the second half is garbled in the source, "satyayāmitayā satyā sumatyā"
+- **92.89**: read as meṣamupayāti, source has meṣaupayādi
+- **92.95**: read as vā mano, source has vāmano
+- **92.99**: read as svāminnadṛṣṭayogena, source has svāminna dṛṣṭayogena
+- **92.102**: uncertain. "dineśamasyai" is unclear in the source
+- **93.5**: "hareḥ" is taken as "of the lion", since the verse has nāgāḥ, elephants
+- **93.9**: read as tasmai, source has tasmā eva
+- **94.14**: "priyāpriyaḥ" is taken as "to whom even the unkind are dear"
+- **94.32**: read as asamāhitaḥ, source has vedaśarmāsamāhitaḥ
+- **94.57**: read as kiṃ naraiḥ, source has kinnaraiḥ
+- **94.64**: read as ūrddhvaraktākṣān, source has rddhvaraktāṃśca
+- **94.91**: read as prakīrṇopaskarāṇi, source has prakīrṇāyaskarāṇi
+- **94.96**: read as pretā, source has prītā
+- **94.97**: read as trapā, source has tasya
+- **94.108**: uncertain. text corrupt, taken as an etymology of Mādhava from Mā, Lakṣmī
+- **94.116**: read as vidhāya, source has vihāya
+- **94.118**: read as darbhabaṭukasnāna without the negative, source has na darbhabaṭukasnāna
+- **94.131**: read as cākarṇaya bhūpāla, source has cākarṇya bhūpālaḥ
+- **95.75**: read as pūjāṃ taiḥ, source has pūjānte
+- **95.86**: read as hṛdā, source has hṛta
+- **95.87**: read as siddhabhāvitām, source has siddhibhāvitām
+- **95.88**: read as nyastāṅgāṃ, source has nyastāṃ gāṃ
+- **95.99**: read as mekhalāgarta, source has mekhalāvarta
+- **95.105**: read as brahma, source has brahman
+- **95.118**: read as vaiṣṇavaiḥ, source has vaiṣṇavaḥ
+- **95.127**: uncertain. rucerbhartā bhujaṅgamaḥ taken as lover and keeper
+- **95.128**: uncertain. vyayārthamayanaṃ dharmaṃ is obscure
+- **95.138**: uncertain. read as candra as a comparison, source has yathoddiṣṭasya candrasya
+- **96.3**: read as ādikolasya, source has ādilokasya
+- **96.23**: read as ye vā yavāśana, source has ye vāyavāśana
+- **96.54**: pākabheda taken as making unfair differences in the food served
+- **96.61**: uncertain. vaheta yaśasteṣāṃ is obscure
+- **96.100**: read as pāpatrāṇaṃ, source has pādatrāṇaṃ
+- **97.1**: read as na with svargaṃ also
+- **97.8**: read as saukhyaṃ, source has sakhyaṃ
+- **97.31**: read as antyaṃ, source has anyaṃ
+- **97.35**: uncertain
+- **97.51**: read as kāyasya, source has kāmasya
+- **97.60**: read as nāsti kaḥ, source has nāstikaḥ
+- **97.71**: read as sindhavaḥ, source has siddhayaḥ
+- **97.86**: uncertain. rudram is obscure, taken as belonging to Rudra
+- **97.103**: read as kakṣāgni, source has karṣāgni
+- **97.104**: read as pāpamatipātakameva, source has pāpameti pātakameva
+- **98.17**: uncertain. read as śvetāni puṣpāṇi, source has śvetāśvapuṣpāṇi
+- **98.42**: karapatrikā taken as hand fan
+- **98.63**: read as anubhūya tāṃ, source has anubhūyatāṃ
+- **98.77**: uncertain. vimuktaṃ brahmatīrthaṃ is obscure
+- **98.106+**: read as hyanto'yaṃ, source has hyaṃ toyaṃ
+- **98.115**: read as kālo, source has akālo
+- **99.36**: uncertain. śiroruhāḥ is obscure here
+- **99.37**: read as śamayā, source has samayā
+- **99.43**: uncertain
+- **99.51**: uncertain
+- **99.58**: read as śūnatāṃ, source has śunatāṃ
+- **99.71**: uncertain. the first half is corrupt, taken as the failing of the mind
+- **99.87**: read as vācā, source has vratena
+- **100.16**: read as prājñena vaktavyaṃ, source has prājñe na vaktavyaṃ
+- **100.24**: uncertain. the first half is unclear
+- **101.18**: read as asthitaḥ taken with kuṇapāḥ kīrṇāḥ, source has asthitāḥ
+- **101.19**: read as śava, source has śiva
+- **101.31**: read as ha tān, source has hatān
+- **102.3**: read as muktāghāḥ, source has muktaughāḥ
+- **102.24**: uncertain. saṅkhyāsu taken as standing first in the count of givers
+- **103.27**: read as sutrāmaratna, source has sutrāmaheti
+- **103.42**: tarakṣu, strictly a hyena or wolf, given as tiger
+- **104.45**: uncertain
+- **104.47**: uncertain
+- **104.62**: read as prokṣya, source has praśasya
+- **104.81**: uncertain
+- **104.87**: uncertain
+- **104.94**: uncertain
+- **105.21**: read as sarāmā munivaryāḥ, source has sa rāma munivaryāḥ
+- **105.32**: uncertain
+- **105.52**: uncertain
+- **105.59**: read as munivākyena, source has manvākyena
+- **105.84**: read as grahādivyatiriktasya, source has gṛhādivyatiriktasya
+- **105.88**: uncertain
+- **105.90**: uncertain
+- **105.91+**: source hya dvijasya could be a slip, read as advijasya
+- **105.102**: the source repeats 105.101 word for word
+- **105.127**: uncertain
+- **105.157**: read as jambīram, source has utkṛṣṭaphalitaṃvīram
+- **105.194**: read as tanuraktoṣṭham ākarṇa, source has tanuraktottamākīrṇa, compare 105.228
+- **105.213**: uncertain
+- **105.231**: uncertain
+- **106.76**: uncertain
+- **107.36**: read as vālī sugrīvagrasanam, source has vālisugrīvagrasanam
+- **107.55**: uncertain
+- **107.78**: the words "killed by you" are spoken to Vīrabhadra, though 107.56 names the three gods as hearers
+- **108.16**: read as putram, source has putrān
+- **108.20**: uncertain
+- **108.38**: uncertain
+- **108.49**: uncertain
+- **108.67**: uncertain
+- **108.72**: uncertain
+- **108.77**: read as vividhaphaladā or the like, source has viphaladā, which would mean "gives no fruit"
+- **109.9**: uncertain
+- **109.12**: uncertain
+- **109.30**: read as jambuka, source has jantuka
+- **109.70**: uncertain
+- **109.93**: uncertain
+- **109.106**: read as kṛtsnā, source has kṛṣṇā
+- **110.35**: uncertain
+- **110.45**: uncertain
+- **110.52**: read as aśaivānām, source has aśaucānām
+- **110.71**: uncertain
+- **110.78**: avyasanam is taken as "without passion", it could also mean "without vice"
+- **112.20**: uncertain
+- **112.22**: uncertain
+- **112.54**: "mā hara" (do not take) sounds the name Hara, which 112.70 refers back to
+- **112.57**: read as tuṣṭā aham (I am pleased), source has te tuṣṭā
+- **112.78**: read as prathame ... prītir atyutkaṭā, source has pratime prītiratyuktatkaṭāti
+- **112.84**: read as mahārajatam (gold), source has mahārāja tam
+- **112.113**: read as an invitation to feed him, source has na hi bhojaya
+- **113.4**: uncertain
+- **113.43**: read as vāṃśikyau (flute players), source has vaśinyau
+- **113.49**: read as sudaśanānvitāḥ (with fine teeth), source has daśanānvitāḥ
+- **114.14**: uncertain
+- **114.17**: read as nibiḍacchāyaṃ (dense shade), source has ni biḍacchāyaṃ
+- **114.48**: uncertain
+- **114.70**: read as na ca kaścin mayā samaḥ, source has nacakaścinmayāsamaḥ
+- **114.96**: uncertain
+- **114.123**: read as prahlādādyā dānaveśvarāḥ, source has prahlādā ddānaveśvarāḥ
+- **114.166**: uncertain
+- **114.174**: uncertain
+- **114.199**: read as sucūta (good mango), source has sucūna
+- **114.210**: uncertain
+- **114.214**: uncertain
+- **114.216**: read as jātyakam (jasmine), source has jāpyakaṃ
+- **114.219**: uncertain
+- **114.234**: uncertain
+- **114.285+**: read as "to the monkey" (hari can mean monkey), source has harim
+- **114.302**: uncertain
+- **114.307**: uncertain
+- **114.328**: read as muktāśuktyā ca puṣpādikarasena vā, source has muktā bhuktyā ca puṣpādika sareṇavā
+- **114.330**: uncertain
+- **114.332**: uncertain
+- **114.339**: uncertain
+- **114.356**: uncertain
+- **114.361**: read as rudan nyapatad bhūmyām, source has rudraṃ nyapātayadbhūmyāṃ
+- **114.372**: uncertain
+- **114.443**: uncertain
+- **114.464**: uncertain
+- **114.467**: uncertain
+- **114.470**: uncertain
+- **114.492**: uncertain
+- **115.18**: the numbers 115.17 and 115.18 follow the source rows, the action runs on into 115.19
+- **115.36**: uncertain
+- **115.58**: the list in 115.59 and 115.60 answers "what kind should be avoided", source has only sarvasya lakṣaṇam
+- **115.61**: uncertain
+- **116.9**: uncertain
+- **116.34**: the source has munir after bhagavān, here left out as a slip
+- **116.41**: vibhīṣaṇa may be the word "terrible" rather than the name
+- **116.57**: uncertain
+- **116.63**: a very long prose compound with many damaged words, given in its main sense
+- **116.139**: the source names no new subject for the fight and the return, Daśaratha or Rāma is meant
+- **116.186**: uncertain
+- **116.194**: read as rājā sa nācarat, source has rājāsanācarat
+- **116.195**: uncertain
+- **116.196**: uncertain
+- **116.198**: uncertain
+- **116.240**: uncertain
+- **116.249**: 'taking on their own likeness' may be meant, the source has ātmarūpaṃ
+- **116.281**: read as athāha rāvaṇo, source has athāhaṃ rāvaṇo
+- **117.5**: uncertain
+- **117.6**: uncertain
+- **117.42**: read as yo na dadyāt, source has yo dadyāt
+- **117.44**: uncertain
+- **117.46**: the source has no verb for the second half
+- **117.48**: pādasandhi, literally 'foot joint', is taken as an artificial foot
+- **117.65**: read as suṣvāpāvyākulendriyaḥ, source has suṣvāpā vyākulendriyaḥ
+- **117.144**: the last sentence reads as narration inside the speech
+- **117.215**: uncertain
+- **117.238**: uncertain
+
+## 6. Uttara Khaṇḍa
+
+- **1.15**: uncertain
+- **4.31**: uncertain. second half corrupt, sundarīṃ ... merubhuvobhuvam
+- **5.71**: uncertain. śrutir may be corrupt, perhaps the sky or earth is meant
+- **6.20++++**: uncertain
+- **6.20+++++**: uncertain
+- **6.23**: uncertain
+- **6.28**: uncertain
+- **7.53**: uncertain
+- **8.26**: uncertain
+- **9.12**: uncertain. first half corrupt, sukharogo yathā syāsīt
+- **9.32**: uncertain
+- **12.34**: uncertain
+- **12.53**: uncertain
+- **13.15**: uncertain. the syntax is loose and the meaning of the signs is a best reading
+- **14.15**: uncertain. the text reads "bhramam āpa", he met with confusion, but the next verse has him see the truth
+- **14.44**: uncertain
+- **15.26**: "bahuśastrāṇi" weapons is odd here, perhaps "vastrāṇi" garments was meant
+- **15.65**: uncertain. the second half of the verse is badly damaged in the source
+- **15.72**: uncertain. the last line, about one seated there and the beauty of his attendants, is too broken to construe
+- **17.50**: uncertain
+- **18.54**: uncertain. the first line is obscure, and the speaker is named only at 18.56 as Kṛṣṇa
+- **18.155**: uncertain
+- **20.23**: "sapatnyā" is read as "with her co-wife", the grammar is loose
+- **22.21**: uncertain
+- **22.22**: uncertain
+- **22.30**: uncertain
+- **22.42**: uncertain
+- **22.43**: uncertain
+- **28.22**: uncertain. The words on giving up his life repeat 28.21 and do not fit the king's further deeds in 28.23 to 28.26, so they are probably a copying slip
+- **29.10**: uncertain
+- **29.11**: uncertain
+- **30.23**: uncertain
+- **31.18**: uncertain
+- **31.33**: uncertain
+- **32.36**: uncertain
+- **32.44**: uncertain
+- **32.55**: Read as maulika, "original"; the source has mauktika, "of pearl"
+- **32.63**: uncertain
+- **34.34**: uncertain
+- **34.52**: uncertain
+- **35.4**: From here a king is questioned, though the row at 35.1 names only Mahādeva as speaker; Gautama is named at 35.29, so these are probably his words to the king
+- **35.10**: The verse ends with "vāḍava", O Brahmin, which does not fit an address to a king; left out
+- **37.29**: uncertain
+- **64.38**: uncertain
+- **64.69**: uncertain. The verse has no verb: the sight either brings the guilt of killing a Brahmin (if Śūdras are still meant) or removes it (if Brahmins are meant)
+- **65.14**: uncertain
+- **70.6**: uncertain
+- **70.22**: uncertain
+- **71.189**: uncertain
+- **71.194**: uncertain
+- **71.232**: uncertain
+- **71.239**: uncertain
+- **71.325**: uncertain
+- **77.6**: uncertain
+- **80.102**: uncertain
+- **81.19**: uncertain
+- **81.29**: uncertain. read as yāvaka (barley gruel) and gonirhāra, not "fire" and "gonīhāra"
+- **81.38**: uncertain. varasya read as vaṭasya, the undying banyan of Prayāga
+- **83.15**: uncertain
+- **83.31**: uncertain
+- **93.7**: mayā saha read as "with Mā", Lakṣmī, not "with me"
+- **94.17**: uncertain. carma vaikatakam looks corrupt, names of the plants kept as they stand
+- **110.16**: uncertain. "jāto mārge" makes poor sense, perhaps "jāto garbhe" (born in a womb)
+- **115.29**: uncertain. "arkajaviṣṭiyogāt" is unclear, perhaps the touch or glance of Saturn or an inauspicious hour
+- **118.17**: uncertain
+- **124.48**: uncertain
+- **125.62**: uncertain
+- **125.67**: uncertain. first half corrupt (sānubandho'tiparyāso), sense guessed
+- **125.68**: uncertain
+- **125.165**: text reads jñānaṃ for Kali, taken as dānaṃ in keeping with the set saying
+- **128.123**: uncertain
+- **128.229+**: uncertain
+- **128.249**: uncertain
+- **128.273**: The source has stray "na" syllables put in all through this verse, and they were left out
+- **128.292**: uncertain
+- **129.83**: uncertain
+- **129.184**: uncertain
+- **129.190**: uncertain
+- **129.261**: uncertain
+- **129.268**: uncertain
+- **129.285**: uncertain
+- **132.16**: uncertain
+- **132.31**: uncertain
+- **132.36**: uncertain
+- **132.48**: uncertain
+- **132.97**: uncertain
+- **132.100**: uncertain
+- **132.127**: uncertain
+- **132.132**: uncertain
+- **132.147**: uncertain
+- **132.148**: uncertain
+- **132.149**: uncertain
+- **133.6**: The sixth place is missing. The source has the line of 133.8 here by mistake
+- **133.23**: uncertain
+- **135.92**: The source says "only bathing" (snānamātraṃ), read as "only my place" (sthānamātraṃ)
+- **139.11**: uncertain
+- **148.3**: uncertain. yojanasmṛtivibhramāt is unclear, taken as remembrance from a yojana away
+- **150.4**: read as labdhā sīteti, source has labdhvā sīteti
+- **150.11**: read as pratiṣṭhāpya, source has prasthāpya
+- **151.63**: read as nimajjya, source has nimajjatu
+- **151.75**: read as praśrito, source has prasṛto
+- **151.80**: read as jānīhi, source has cānīhi
+- **152.43**: uncertain. the relation of the names māhiṣa and śveta is unclear
+- **154.3**: read as pātālagāminī, source has pātālagāminaḥ
+- **162.6**: read as gataḥ, source has gataiḥ
+- **168.6**: uncertain. the clause yo 'jasraṃ sambhāvayati has no clear subject
+- **168.24**: read as bakāḥ, source has vaṭāḥ
+- **168.30**: read as devadhānīṃ, source has devadānīṃ
+- **168.52**: read as ko 'nto and svabhāvanihatāḥ, source has kathayantaḥ and svabhāva nihitā
+- **171.2**: puṣkareṇa taken as water, it could also mean a lotus
+- **174.53**: read as tāmraratna, source has tāmrantra
+- **174.71**: read as ye narā jātā, source has yena rājā tā
+- **175.24**: uncertain. yadābhyāsaparādhīnau is unclear
+- **176.10**: read as saupuranāmani, source has 'sau puranāmani
+- **176.15**: read as dṛśānanda, source has daśānanda
+- **176.27**: uncertain. it is unclear whether mother or daughter is meant as the wife
+- **176.30**: read as vyādho 'sau, source has vyādhau
+- **177.14**: uncertain. the verb parāmṛśat does not fit a sound in the sky
+- **177.34**: read as evaṃ, source has emaṃ
+- **177.46**: text corrupt, āmodyannamālokairātmānaṃ taken loosely as gladdening with glances
+- **177.48**: read as vadanodgīrṇa, source has vada nodgīrṇa
+- **177.56**: read as muktā, source has yuktā
+- **177.58**: read as tvayā samavartinā, source has mayā samayavartinā
+- **178.7**: read as tale, source has phale
+- **178.12**: read as vismitaḥ, source has vismṛtaḥ
+- **178.28**: read as yauvanasyārthe, source has yo vanasyārthe
+- **178.31**: read as avikṛtātmanaḥ, source has ravikṛtātmanaḥ
+- **179.2**: read as madreṣu possible, a country, source has bhadreṣu
+- **179.15**: read as akasmādeva tatsnānānmaraṇe, source has akasmādevatatsnānānmaraṇe
+- **180.9**: uncertain
+- **180.13**: uncertain
+- **180.21**: read as divi, source has devī
+- **180.50**: read as pratipadyante, source has pratidadyante
+- **180.53**: source repeats 180.50 to 180.51 here
+- **180.70**: read as prāsāda, source has prasāda
+- **180.76**: uncertain
+- **181.5**: read as niśīthakalpāyāṃ or the like, source has dharmakalpāyāṃ
+- **181.9**: uncertain
+- **181.34**: uncertain. read as iṣṭatamaṃ jñātvā without ṣaṣṭham, source has ṣaṣṭhamiṣṭatamaṃ
+- **183.16**: source gives the first half to the goat, it may belong to the Brahmin's request (manaḥ sarvān unclear)
+- **183.20**: read as ājighrann anannam or the like, sense not certain
+- **183.32**: read as parāvṛtya, source has prāvṛtya
+- **183.39**: read as anye naiva, source has anyenaiva
+- **183.51**: uncertain
+- **183.55**: read as kaṃ vā saṃsmaratā suram, source has kaṃ vāsaṃ smaratāsuram
+- **184.4**: read as asīmamahimāmbhodhe, source has āsīnmamahimāmbhodhe
+- **184.22**: uncertain
+- **184.28**: read as padbhyāṃ, source has padmāṃ
+- **184.52**: read as gadā, source has ṅgadā
+- **185.7**: read as janaiḥ, taken with 185.6, source has javaiḥ
+- **185.9**: uncertain
+- **186.20**: read as niṣkalā, source has niṣphalā
+- **186.24**: uncertain
+- **187.11**: read as cittabhuvaḥ, source has citte bhuvaḥ
+- **187.21**: uncertain
+- **187.26**: text corrupt, saṃhārinisvanaḥ taken as a charming sound
+- **187.58**: uncertain
+- **188.3**: uncertain. sāvitrīprahatairapi is not translated, its sense is unclear
+- **188.4**: uncertain
+- **188.16**: read as nṛpaḥ, source has nṛpaṃ
+- **188.17**: virarāma does not fit and is left out
+- **188.24**: read as ghanaroṣayā, source has dhanaroṣayā
+- **188.26**: read as hariṇā, source has haraṇā
+- **189.2**: uncertain. source has devāsaṅghā, a word for foes such as dviṣatsaṅghā would fit better
+- **189.30**: uncertain. read as samārūḍho or the like, source has samāpṛṣṭo
+- **189.40**: read as muktasaṃsāravāsanam, source has muktasaṃsāravāsanāt
+- **190.2**: read as khaḍgabāhuḥ as in 191.2, source has khaṅgabāhuś
+- **190.19**: read as bhītāṃ calitavān, that is fear, source has bhītāncalitavāṃs
+- **190.28**: read as lakṣa, source has lakṣya
+- **190.32**: read as mantraviśvāsāt, source has mantriviśvāsāt
+- **191.11**: read as vāraṇo, source has vāruṇo
+- **191.20**: read as dānaiḥ, source has dhānaiḥ
+- **192.30**: read as na mārgā vihitāḥ, source has na mayā vihitā mārge
+- **192.40**: read as nodakaprapā, source has nodakaprabhā
+- **193.31**: read as adharmamitreṇa, source has dharmamitreṇa
+- **193.37**: taken in the traditional sense: aṭṭa food, śiva Veda, śūla selling, keśa the body
+- **193.61**: read as aghāḍhyā asurāyante, source has aghā dyā surāyante
+- **193.66**: read as sthāpito hyaśuciḥ, source has sthāpitodya śuciḥ
+- **193.84**: read as śaraṇabhūtaṃ, source has araṇabhūtaṃ
+- **194.1**: read as yatiścākathayat, source has yataścākathayaṃ
+- **194.6**: read as gātrāṃ, source has gāttvāṃ
+- **194.43**: read as bhūribhāgyena, source has bhūribhāgena
+- **194.70**: read as mahadākhyānamātmārāmamanoharam, source has mahadākhyātumātmārāma manoharam
+- **195.73**: read as namrābjabhuvaḥ kumārān, source has namrābjabhuvaḥ kumārāt
+- **195.77**: read as nāradasampraṇītā, source has nārada sampraṇītā
+- **196.9**: read as parākhyām, source has parākhyāt
+- **196.34**: "from their sighs" is supplied, the verse has only "lukewarm water"
+- **196.71**: read as gokarṇaṃ taṃ sutaṃ, source has gokarṇaḥ taṃ sutaṃ
+- **197.110**: read as virajayā hyatyadbhutaṃ, source has vijayayāhyatyadbhutaṃ
+- **197.111**: uncertain
+- **197.112**: uncertain
+- **197.113**: read as āpāyaṃ sa dhenusambhavo and nagāhākhya (naga = seven), source has apyāyasadhenusambhavo and na gāhākhya
+- **198.14**: "alone" is supplied, the verse says only that such a one should not be made speaker
+- **198.38**: read as gobhūsvarṇāmbarādibhiḥ, source has gobhūsvargaṃ varādibhiḥ
+- **198.42**: uncertain. nīpura is not a known offering, perhaps nīpa (kadamba) is meant
+- **198.116**: read as nagātmaje, source has nagātmane
+- **199.3**: uncertain
+- **199.10**: read as vijñānasannidhe, source has vijñānasannidhiḥ
+- **199.24**: read as śakro 'vakramatiḥ, source has śakro vakramatiḥ
+- **199.29**: read as yadyūyaṃ, source has yadyayaṃ
+- **199.38**: read as mahīpate, source has mahīyate
+- **199.44**: read as padośca, source has yadośca
+- **199.46**: read as kāmayeḥ and bhaviṣyasi, source has kāmaye and bhaviṣyati
+- **200.52**: uncertain
+- **201.42**: read as hitopadeśaniratā, source has hitopadeśaviratā
+- **201.50**: read as nṛtyavādyakaiḥ, source has nṛtyabādhakaiḥ
+- **201.63**: read as bhramadbhramaraketanam taken with the flags, sense a little loose
+- **201.65**: uncertain. read as latāseka-tatparomāsakhīdharam, hārapūrā is unclear
+- **201.76**: read as kuto gaurī na pipriye, source has kuto gaurīnapi priye
+- **201.83**: "to you" (te) and "daughter-in-law" (snuṣayā) are as printed, Devala treats the couple as his children
+- **202.4**: read as sudakṣiṇākhyayā, source has sudakṣaṇākhyayā
+- **202.6**: read as doṣṇā, source has doṣo
+- **202.40**: uncertain
+- **203.51**: sakalodbhavaḥ taken loosely as having every blessing
+- **203.52**: read as mātāmahyā, source has mātāmahī
+- **204.21**: read as pravṛttiḥ, source has pravṛttiṃ
+- **204.25**: read as anarjayan, source has atarjayan
+- **204.64**: read as palaṃ svayaṃ, source has palaṃ dvayaṃ
+- **204.71**: read as sa keśeṣu, source has sakośeṣu
+- **204.72**: read as koṣṇaṃ ca, source has kośācca
+- **204.97**: read as arjitaṃ, source has arpite
+- **204.99**: read as mayi samudyate, source has mapi samudyate
+- **204.103**: read as so'risuhṛtsamaḥ, source has sori suhṛtsamaḥ
+- **204.106**: read as tanumadhyayā, source has tanumadhyamā
+- **204.129**: read as ānṛṇyam, source has āṇyam
+- **205.7**: viṣṇuḥ sadgatiḥ prāpitaḥ is unclear, taken as he turned to Viṣṇu
+- **205.25**: read as dhyāyatāmayam, source has dhyāyatāmaham
+- **205.27**: read as kutaste na, source has kutastena
+- **205.41**: read as anarjayan, source has atarjayan
+- **206.12**: read as sādhvyo'pi, source has sādhyopi
+- **206.25**: uncertain. the image of the cow and the field is obscure
+- **206.41**: read as bhartṛmukhāni, source has bhartṛsukhāni
+- **206.57**: uncertain. yajñāṃśca rasato is not translated, it looks corrupt
+- **206.63**: read as yeyamanaghā, source has ye mamanaghā
+- **207.17**: read as rāhudantānāṃ, source has rāhudattānāṃ
+- **207.37**: read as samīhitaṃ, source has samītiṃ
+- **207.42**: read as dvitīyaṃ, source has divatīyaṃ
+- **207.47**: uncertain. māyā taken as the city Māyā, Haridvāra
+- **207.55**: read as asya nāmani, source has śatanāmani
+- **207.59+**: read as sukṛtaṃ te nimajjanam, source has sukṛtaṃ tena majjanam
+- **208.18**: read as prodyataika, source has pradyotaika
+- **208.21+**: source calls the speaker haridattaja, though he is Vimala's friend, so the name is left as the Brahmin
+- **208.58**: read as samupāgatam, source has saptamāgatam
+- **209.6**: read as aghayuktasya, source has adyayuktasya
+- **209.16**: read as kṛpāṇaṃ, source has kṛpaṇaṃ
+- **209.36**: uncertain. read as nātha sadguṇapāthodhe, source has nāmamārgeṇa pāthodhe
+- **209.40**: read as rakṣitam, source has rakṣiṇam
+- **209.52**: read as karmādhīnaṃ yato, source has karmārdhā neyato
+- **209.55**: read as guṇojjhitam, source has guṇorjitam
+- **209.59**: krodhaṃ kept as anger, though śokaṃ (grief) would fit the speech better
+- **210.17**: read as apamṛtyum, source has ayaṃ mṛtyum
+- **210.28+**: read as bhruvaṃ kṛtvā, source has dhruvaṃ kṛtvā
+- **210.38**: read as kṛpāṃ, source has kriyāṃ
+- **210.53**: read as gurusnehān, source has gurusnehaṃ
+- **212.7**: read as purīyaṃ, source has putreyaṃ
+- **212.15**: read as mā yāhi, source has na yāti
+- **212.16**: read as rājannākarṇya in the sense rājan ākarṇya, and dvijaśreyabhṛto is loose
+- **212.20**: read as yadāgatya, source has yathāgatya
+- **212.28**: uncertain. varadavṛndapāt is obscure
+- **212.41**: uncertain. read as tasmāt, source has asmāttaṃ
+- **212.43**: uncertain. the clause on the doorkeepers is garbled
+- **213.11**: read as upahasanti, source has upaharanti
+- **213.18**: read as avyavasāyinaḥ, idle
+- **213.40**: read as dūtikānyāsāṃ, source has dūtikānyāsaṃ
+- **213.44**: read as āpaṇam, source has paṇam
+- **213.56**: read as ugrastu, source has guhyastu
+- **213.67**: read as āhedaṃ, source has ādehaṃ
+- **213.71**: uncertain. hitrakam is not understood and is left out
+- **214.3**: read as savyena, source has samena
+- **214.57**: read as yoniparamparām, source has yoniparaṃ parām
+- **214.101**: uncertain
+- **215.22**: read as kathiṣyate, source has kariṣyate
+- **216.22**: read as nityāśrayam, source has nityāśramam
+- **216.29**: read as harṣaviṣādau, source has harṣavivādau
+- **216.34**: read as aṅgada uvāca, source has nārada uvāca
+- **216.35**: read as anujānītam, source has avajānītam
+- **216.38**: uncertain
+- **216.59**: read as evam anyāyam ārebhe, source has evamapyadyamārebhe
+- **216.64**: uncertain
+- **216.70**: read as sāgarān, source has sāgarāt
+- **216.98**: read as iha, source has aham
+- **217.3**: read as tiraścāmapi, source has vatiraścātamapi
+- **217.10**: read as nṛpa, source has nṛpaḥ
+- **217.12**: read as cikīrṣayā, source has jihīrṣayā
+- **217.14**: read as yutaḥ, source has yataḥ
+- **217.35**: suraśreṣṭha (best of gods) is an address to the Vaiśya, given as best of men
+- **218.2**: read as prasannaḥ, source has prasannaṃ
+- **218.41**: read as hṛdi duḥsaham, source has hariduḥsaham
+- **218.45**: read as dine, source has dhane
+- **219.13**: read as tapasyāyāsyati (tapas is Māgha), source has tapasyāyāsyate
+- **219.29**: read as māṃ sādhuṃ, source has tāṃ sādhuṃ
+- **219.43**: uncertain
+- **219.48**: read as snānena or similar for tena, the bathing is taken from 219.49
+- **220.14**: uncertain
+- **221.22**: uncertain
+- **221.30**: read as upajahre, source has upajahṛ
+- **221.32**: read as itīcchayā, source has pratīcchayā
+- **221.35**: uncertain
+- **221.43**: read as marālāsana, source has karālāsana
+- **221.49**: read as samāruhya, source has samālokya
+- **222.11**: read as kevalo miṣṭabhuggṛhe, source has kavalo miṣṭabhugrahaḥ
+- **222.40**: read as tadgaṇatvabubhūṣayā, source has tadguṇatvabubhūṣayā
+- **222.60**: read as atrir atrāpi, source has atriratrāpi
+- **222.68**: śivaṃ jagāma may also be meant as "took leave of Śibi" (śibiṃ)
+- **222.83**: read as yatra ca kratuḥ, source has yatra cakratuḥ
+- **223.23**: read as prapattiḥ, source has prayatiḥ (compare 223.75 and 226.11)
+- **223.33**: read as avyabhicāreṇa, source has vyabhicāreṇa
+- **223.56**: read as samācaret, source has samācet
+- **223.71**: read as ityuktā munayaḥ, source has ityuktvā munayaḥ
+- **224.59**: uncertain
+- **224.71**: uncertain
+- **225.51**: read as śriyam, source has śriyām
+- **226.13**: read as dvayam, source has vayam
+- **226.26**: read as jñānagandhādayaḥ, source has jñānaṃ dhādayaḥ
+- **226.29**: read as akāreṇaiva, source has vakāreṇaiva
+- **226.30**: read as akāreṇa, source has ākāreṇa
+- **226.31**: read as śeṣī, source has śeṣo
+- **226.34**: read as jñānāśrayaḥ, source has jñānāśramaḥ
+- **226.40**: read as namasā, source has manasā (the passage explains the word namaḥ; so also in 226.41 to 226.44, 226.48 and 226.49)
+- **226.42**: read as namasā rahitaṃ, source has namasā sahitaṃ
+- **226.77**: read as avyayātmā, source has vyayātmā
+- **227.1**: read as mama, source has mayā
+- **227.23**: read as dhanado yamo'gniḥ, source has dhanadopamogniḥ
+- **227.37**: uncertain
+- **227.71**: uncertain. Garbled echo of Rigveda 1.154.6; tatsaśubhāhvayeḥ is unclear
+- **227.74**: uncertain. First half (sāmānyā vibhite bhūminte) is corrupt; it echoes Rigveda 3.54.7
+- **228.9**: read as vivarjitam (qualifying mokṣa), source has vivardhitāḥ tam
+- **228.79**: read as avikārāya, source has vikārāya
+- **229.2**: read as brahma (the Lord), source has brahmā
+- **229.41**: The verse names only two Rāmas (rāmo rāmaśca) and in all nine; "axe" and "Raghu's line" are added to tell them apart
+- **229.48**: uncertain. devajayārāmaṃ is unclear, perhaps a corrupt form of a name
+- **229.50**: uncertain. The figure pañcapadmābhir yojanaiḥ is corrupt
+- **229.56**: uncertain
+- **229.97**: uncertain. suvarṇaśubhrayugala has no noun; earrings supplied from the parallel in 229.138
+- **229.107**: read as tapta (refined), source has sapta
+- **229.172**: read as raktādhara (red lips), source has raktadhāra
+- **230.19**: uncertain
+- **231.27**: read as yadapāṅgekṣitā, source has yadapāṅge kṣitā
+- **232.31**: kaligaṃ is taken as kaliṅga, a gourd or melon; the plant is not certain
+- **232.42**: read as divyapuṣpair, source has dityapuṣpair
+- **235.15**: uncertain
+- **235.25**: read as mayi bhaktāśca, source has mayi muktāśca
+- **235.39**: read as na śakyam (not able), source has tatra śakyam
+- **235.40**: uncertain. Source literally has "ātmanāśāya bhavatu"; the sense and the context need a negative
+- **236.26**: read as śāṅkhaṃ (of Śaṅkha), source has sākhyaṃ
+- **237.9+**: read as deva tvayaiva nihatau, source has devatva yaiva nihato
+- **238.71**: sarvabhūtahitaṃ is applied to Prahlāda; it may be an error for sarvabhūtāhitam, "harmful to all beings", said of the poison
+- **238.79**: read as daityāya (to the Daitya), source has dainyasya
+- **238.95**: uncertain
+- **239.12**: uncertain. read as vihagendre (lord of birds), source has maṇḍalendre
+- **239.20**: uncertain
+- **239.22**: read as dayekṣaṇād (compassionate glance) or dayayā kṣaṇād; source has daye kṣaṇād
+- **241.15**: read as upanītastato, source has upanītaṃ stuto
+- **241.17**: read as rāmaḥ, source has rāmaṃ
+- **241.62**: read as kiṅkarān, source has kiṅkarāḥ
+- **242.1**: read as dvādaśārṇaṃ, source has dvāśārṇaṃ
+- **242.47**: read as rājñā, source has rājā
+- **242.84**: read as vajrādi, source has vastrādi
+- **242.119**: read as gacchantau, source has gacchantī
+- **242.176**: read as āpnomi, source has āpnoti
+- **242.256**: read as rāvaṇaḥ, source has rāvaṇaṃ
+- **242.262**: read as rāghavaḥ, source has rāghavaṃ
+- **242.279**: uncertain. the relative clause yasyodake is loose, sense guessed
+- **242.341**: read as bruve, source has abruvan
+- **243.37**: uncertain. second half is garbled in the source, tadātvamapicatrātuntacchaktir
+- **244.61**: read as svāṅgaṃ, source has svāḍgaṃ
+- **245.54**: read as pūrṇamukhā sthitā, source has pūrṇamukhāsthitā, second half partly guessed
+- **245.80**: read as kadācicchakaṭasya, source has kadācchikaṭasya
+- **245.85**: kṛtaśca in the source is doubtful, taken as took on the guise
+- **245.115**: read as mahatyukthe mīmāṃsante, source has ukte mahati mīmāṃse
+- **245.128**: read as phaṇāsāhasraṃ, source has phalasāhasraṃ
+- **245.142**: uncertain. read as kaumudavarcasi, source has kaumodavarcase
+- **245.177**: read as apahatapāpmatva, source has apahṛtapāpmatva
+- **245.193**: read as bāhū, source has vāhas, following the Vedic hymn this echoes
+- **245.196**: -197 loose echo of the Vedic hymn to Hiraṇyagarbha, construed from it
+- **245.206**: read as rayīṇāṃ, source has trayāṇāṃ
+- **245.263**: abhāṣire (they spoke) does not fit the locative, the sense of sinking in a sea of sorrow is taken
+- **245.273**: read as dattvā cācamanam ambhasā, source has dattvā ca manamambhasā
+- **245.324**: read as kāraṇākāraṇāt, source has karaṇākāraṇāt
+- **245.360**: mahābhāga taken as mahābhāgau, and śṛṅgau as the elephant's tusks
+- **245.363**: read as madhye raṅge, source has madhye vane
+- **246.10**: the names Sugrīvapuṣpaka and Divyapuṣpa may be garbled in the source
+- **247.16**: hiraṇyaka in the source is taken as Hiraṇyakaśipu
+- **247.17**: read as tadātmajaḥ, source has ttadātmajaḥ
+- **247.21**: read as sudhīmatā, source has savidhīmatā
+- **249.4**: the seven bulls belong to Nāgnajitī in the usual story, here the verse has only "her"
+- **249.7**: read as bhārānaṣṭau suvarṇasya, source has bhārānaṣṭasuvarṇāni
+- **249.17**: read as aviśaṅkitaḥ (without fear), source has viśaṅkitaḥ
+- **250.5**: ṣoḍaśasamā taken as sixteen years old, said of Uṣā
+- **250.27**: bāṇena taken as the king Bāṇa, though Bāṇa enters the battle only later, in verse 40
+- **250.53**: uncertain
+- **250.59**: uncertain
+- **250.61**: uncertain
+- **250.62**: uncertain
+- **250.64**: uncertain
+- **251.15**: uncertain. mātrā mṛtyunā samādiṣṭaḥ, the word mṛtyunā (by death) is not clear and is left out
+- **251.25**: read as śastrāstramokṣacaturaṃ, source has śastrāstramokṣamajaraṃ
+- **252.6**: samudyamāno taken as "setting himself against"
+- **252.62**: read as yoṣidveśaṃ and kārṣṇāyasaṃ, source has yoṣidveṣaṃ and kātvāyasaṃ
+- **252.92**: ājagāma (came), taken as his departure with the chariot
+- **252.108**: cāpsu bhe is garbled in the source and is left out
+- **253.19**: read as śrīraṅge, source has śrīṃrage
+- **253.29**: the division between the Kṣatriya and the Vaiśya in 28 and 29 is not clear in the source
+- **253.42**: read as malamūtraṃ, source has mūlamantraṃ
+- **253.104**: daśāheṣu taken as creatures living ten days
+- **253.111**: uncertain. bījāladyaṃ kavacāni is garbled, seedy fruits and mushrooms (kavakāni) are guessed
+- **253.128**: uncertain
+- **253.136**: uncertain
+- **253.145**: uncertain. udyānaṃ (garden) read as a drink, pānaṃ. The month (Phālguna by the order) is not named
+- **253.168**: read as budhaḥ (wise), source has abudhaḥ
+- **253.180**: uncertain
+- **254.16+**: read as pārvaty ehi mayā, source has pārvatye himayā
+- **254.45**: read as sarvāvaguṇavarjitaḥ, source has sarvādyaguṇavarjitaḥ
+- **255.42**: read as lokapitāmaham, source has lokapitāmahaḥ
+- **255.84**: uncertain
+- **255.103**: anviṣṭāḥ taken as anvitāḥ (joined, furnished)
+
+## 7. Kriyā Khaṇḍa
+
+- **2.100**: read as pippalāropiṇo, source has pippalārohiṇo
+- **3.6**: read as na siddhyati in sense, source has siddhyati without a negative
+- **3.13**: uncertain
+- **3.23**: the last quarter repeats 3.22 and seems out of place
+- **3.29**: read as niścinto, source has niścito
+- **3.80**: read as pitravajñā, source has mitrāvajñā
+- **4.19**: read as tyajanti, source has yajanti
+- **4.92**: pratisattama taken as patisattama
+- **5.45**: read as mā, source has māṃ
+- **5.68**: read as sindhupāradvīpājñaḥ, source has sindhupāra pratīpājñaḥ
+- **5.90**: read as pāntho, source has pārtho
+- **5.98**: uncertain. read as mādhavo mugdhaḥ and aprajñātvā, source has mādhvyā mugdho and prajñātvā
+- **5.105**: read as gagane kasya, source has gaganaikasya
+- **5.134**: uncertain. read as nidrayā, source has nindayā
+- **5.147**: read as pattīnāṃ, source has patrīṇāṃ
+- **5.183**: read as jāḍyaṃ jahīhi, source has jāḍyaṅgṛhīti
+- **5.191**: read as tyakṣyante, source has yakṣyante
+- **5.201**: read as sapatnam, source has sapannam
+- **6.13**: read as dṛṣṭvā, source has draṣṭuṃ. The verb "struck" is not in the row but is meant
+- **6.27**: read as cāsya dustare, source has cāsyaduttare
+- **6.33**: read as khaḍgayonau, source has kalpayonau
+- **6.44**: taken as the thoughts of Praceṣṭa, up to the middle of 6.46. The verses do not name the speaker
+- **6.62**: uncertain
+- **6.91**: uncertain
+- **6.94**: read as bhukto, source has mukto
+- **7.32**: read as nibaddhāṅgulihastāś, source has niṣiddhāṅgulihastāś
+- **7.38**: read as kasmād, source has akasmād
+- **7.90**: read as mahāraṇe, source has mahārṇave
+- **7.106**: read as yātu, source has jātu
+- **8.36**: uncertain
+- **8.65**: read as tathā, source has sthatā
+- **8.75**: read as magnena, source has mānena
+- **8.90**: read as kṛśāṅgīṃ and puṣpake tāṃ, source has kṛṣṇāṅgīṃ and puṣpaketāṃ
+- **8.92**: uncertain
+- **8.100**: read as kuśalaṃ/phalaṃ, source has kulaṃ
+- **9.51**: read as japo, source has jayo
+- **9.73**: the row names the Sun's world, but the rest speaks of the Moon
+- **9.81**: "dreadful" is taken with the soldiers (bhayaṅkaraiḥ), source has bhayaṅkarau
+- **9.87**: read as bhūpo, source has bhūyo
+- **9.109**: read as nihataḥ, source has nitaḥ
+- **9.122**: uncertain
+- **9.127**: read as me'tipātakam, source has me nātipātakam
+- **9.134**: Indra is supplied as the speaker, from verse 9.136
+- **9.143**: read as sā dāsyakāntā or sā'sya kāntā, source has saudāsyakāntāṃ
+- **10.22**: the source has "on the fifth" twice, given once
+- **10.53**: read as atidurjayāḥ, source has atidurjaye
+- **10.71**: read as hariṃ, source has hariḥ
+- **11.38**: the last quarter is loose in the source, sense of tadā nahi bhavet inferred
+- **11.44**: ūrṇakair is unclear, taken as earth mixed in with the cow dung
+- **11.76**: read as dehalepanam, source has dehapālanam
+- **11.111**: read as yaṣṭī, source has ṣaṣṭhī
+- **11.122**: read as tridive nātra, source has tridinenātra
+- **11.123**: source has vāradvayam (twice) as in 11.122, three times may be meant
+- **11.159**: suraśreṣṭha is an address to Jaimini, rendered as best of men
+- **11.166**: uncertain. pūjākāle bhavet is obscure, the sense may be that the worship is useless
+- **12.22**: pīṭhāsanopi may stand for a name such as Pitāmaha, Brahmā
+- **12.28**: read as prātaḥ, source has prāptaḥ
+- **12.39**: read as gaṇḍūṣamātratoyena, source has gaṇḍūṣamātrato yena
+- **12.77**: the grammar of the second line is broken, vibhāvasuṃ (fire or sun) left out of the comparison
+- **12.80**: uncertain. harasya cyutadehasaṃsthām and pradāsye do not construe, only the general sense is given
+- **12.81**: uncertain
+- **12.87**: kaśāpraharaṇair is literally strokes of a whip, the story has an axe
+- **12.98**: read as taṃ paraśuṃ, source has tatparaṃ
+- **12.103**: manye doṣān may instead mean that the Lord takes the devotee's faults upon himself
+- **13.17**: read as cūtaphalair, source has acyutaphalair
+- **13.19**: the source names no reward for the gift of gruel, "So does" joins it to the reward just named
+- **13.29**: uncertain. second line is corrupt, only no bhavitā is clear
+- **13.30**: kandapuṣpa may stand for kunda, a jasmine
+- **13.32**: prasūpuṣpa is not a known flower name, perhaps a mistake for japā, the hibiscus
+- **13.40**: read as maśahārikābhiḥ, source has maṃsārikābhiḥ
+- **13.45**: read as kaivalya, source has kevala
+- **13.54**: baligrāhyā taken as seized by the Asura Bali
+- **13.68**: read as dvipāśca, source has dvīpāśca
+- **13.87**: uncertain. surapatraṃ is unclear, perhaps śrīpatraṃ, the bilva leaf
+- **13.99**: uncertain. mānaṃ na cāpnoti may be corrupt for a phrase about honouring the guest
+- **13.137**: the ending of the second line is broken, prapannārti read as prapannaḥ with ārti
+- **13.153**: read as nanāma, source has nanantha
+- **14.16**: the syntax is loose, brings no good is the sense inferred from the context
+- **14.25**: read as piṣṭakaṃ, source has pīṭhakam
+- **14.30**: the second line repeats that of 14.29, probably a copying mistake
+- **14.35**: read as steyādyaiḥ, source has steyārthaiḥ
+- **15.5**: uncertain. karmaṇā pāpamucyate read as mucyate
+- **15.11**: read as tataḥ, source has yataḥ
+- **15.41**: the source ends with dvija, Brahmin, which does not fit the messengers' speech and is left out
+- **15.44**: uncertain. the speaker is probably Caṇḍa, source has daṇḍa. The first quarter is unclear
+- **15.46**: read as yamadūtās, source has rāmadūtās
+- **15.49**: read as mahāraṇe, source has mahārṇave
+- **15.61**: uncertain. subject and construction of 15.60 to 15.62 are confused in the source
+- **16.3**: śvapacādhikaḥ is literally exceeding an outcaste, taken as worse than one
+- **16.6**: lokakarṣakṛt is taken as winning people, it could also mean troubling them
+- **16.7**: read as priyavādī, source has vipravādī
+- **16.14**: read as phalaṃ prāpya, source has phalamaprāpya
+- **16.32**: uncertain
+- **16.34**: nimisutaḥ, son of Nimi, does not fit Kaṃsa and is left out. The verb is taken from nihataḥ
+- **16.42**: the source has the address dvija, Brahmin, which does not fit Viṣṇu and is left out
+- **16.48**: read as sevakapālinā, source has sevakapāpinā
+- **16.49**: read as phalam, source has kamalam (lotus), the story has a fruit
+- **16.51**: the second line names no subject for bhavati, bear its fruit is inferred
+- **16.57**: the source has only half a verse without a verb, should honour is supplied
+- **17.19**: read as pradīpena, source has pratīpena
+- **17.25**: read as prapanno'smi, source has prapanno'si
+- **17.31**: read as duritaṃ, source has kuruṣecchuritaṃ
+- **17.34**: uncertain
+- **17.52**: read as uttamaṃ, source has uttaraṃ
+- **17.59**: read as kalaśabda, source has phalaśabda
+- **17.88**: anyatra and avinivāraṇam pull against each other, taken as holding back the mind
+- **17.102**: read as smeramukhaṃ, source has smaramukhaṃ
+- **17.134**: read as yasmādajāmila, source has yasmādvrajāmi
+- **17.160**: read as ayonau, source has apsuyonau
+- **17.165**: uncertain
+- **17.167**: read as malamūtraṃ, source has mūlamantraṃ
+- **17.178**: grāmayācaka may stand for grāmayājaka, one who sacrifices for a whole village
+- **17.179**: uncertain
+- **17.181**: parapākakathā, other people's cooking, may be a mistake for talk of other people's sins (parapāpa)
+- **17.195**: uncertain. the first line is garbled, only na, sevaka and yogya are clear
+- **17.211**: uncertain
+- **17.217**: uncertain
+- **17.219**: uncertain. half verse, "tadā tvaṃ tarate vidhiḥ" does not construe
+- **17.227**: uncertain
+- **17.255**: no verb for "sin" in the source, "is destroyed" supplied from the sense
+- **18.31**: "jyāmeśvaraṃ" kept as printed, perhaps Yameśvara
+- **18.49**: read as tarjito, source has varjito
+- **19.25**: read as na bhakṣyaṃ, source has ca bhakṣyaṃ
+- **19.32**: kākīmaṇḍalam taken as a place name
+- **19.43**: read as vrajet, source has vrajan
+- **19.46**: uncertain. read as śeṣaṃ ca, source has śeṣaṃ na (would mean "no remainder is to be eaten"), against 19.45 and the story that follows
+- **19.59**: read as puṇyadrumārpaṇa, source has puṣpadrumārpaṇa
+- **19.64**: uncertain
+- **20.8**: uncertain
+- **20.17**: uncertain. play on jīvana, "life" and "water"
+- **20.29**: read as sthāviraṃ, source has sthāvaraṃ
+- **20.59**: bhadrakīrtipriyā taken as "wife of Bhadrakīrti", could mean "fond of a good name"
+- **20.69**: read as kṛtvā, source has śrutvā
+- **20.71**: read as yāne, source has sthāne
+- **20.96**: read as dravyaṃ or the like, source has karma
+- **20.137**: read as jaratīṃ, source has rajatīṃ
+- **20.143**: read as jvaladdīpāvalī, source has jaladīpāvalī
+- **20.154**: "dviśatair api" has no noun, "years" supplied
+- **20.156**: uncertain
+- **21.7**: uncertain
+- **21.11**: "sañcinoti" (gathers) does not fit, taken as a verb of contempt
+- **21.49**: read as pālitā jñātayo nijāḥ, source has pālitājñā tayonijāḥ
+- **21.51**: read as saṃkṣayaṃ, source has saṃśayaṃ
+- **21.54**: uncertain. read as lohaśayyāyāṃ and mahilām, source has lohaśastrāyāṃ and mahīm
+- **21.56**: read as kṣārāmbu, source has kṣurāmbu
+- **21.60**: uncertain. read as anayaṃ, source has tanayaṃ, no verb in the first half. 21.91 has the king as the speaker of this advice
+- **21.99**: uncertain
+- **21.102**: read as malamūtra, source has malamūla
+- **21.119**: read as sutaśreṣṭha, source has suraśreṣṭha
+- **21.126**: read as brahmaṇo 'haḥ, source has brahmaṇo'haṃ
+- **22.11**: read as pitṛvadha, source has prītivadha
+- **22.20**: read as dhvānaṃ, source has dhyānaṃ
+- **22.28**: read as tadvratam, source has tacchrutam
+- **22.29**: read as sukṛti, source has duṣkṛti
+- **22.81**: uncertain. read as atyamlabhojanaṃ, source has atyantāśanabhojanaṃ
+- **22.101**: read as chatrī, source has kṣattrī
+- **22.110**: uncertain. long-metre verse, badly damaged in the source
+- **22.111**: "sahitaḥ śrīpateḥ priya" taken as "with your beloved Śrī", compare 22.112
+- **22.133**: read as ye na nṛtyanti, source has yena tṛpyanti
+- **23.3**: read as suprājñā, as everywhere later, source here has suprajñā
+- **23.36**: uncertain
+- **23.43**: "śuciḥ" taken as "in grief", "sahatyā" read as "with [me]"
+- **23.70**: uncertain. "jalagrahanivāsinaḥ" is unclear
+- **23.76**: read as smeracāru, source has smaracāru
+- **23.87**: read as andhakūpāḥ and tṛṇāvṛtamukhāḥ, source has andhakarāḥ and tṛṇāvartamukhā
+- **23.90**: read as nagnā, source has nāmnā
+- **23.99**: read as pāpātmasu ruṣā, source has pāpātmā suruṣā
+- **23.112**: "vaco mattā" does not construe, taken as "drunk with pride"
+- **23.138**: read as vadaneṣu, source has vamaneṣu
+- **23.142**: uncertain
+- **23.154**: uncertain
+- **25.36**: uncertain
+- **25.37**: read as bhavaty avittavān, source has bhavati vittavān, the next verses are about the poor host
+- **25.42**: read as sa kṛtvā, source has satyaktvā
+- **25.51**: Jñānabhadra seems to be the Jñātidharma of 25.47, names left as printed
+- **25.55**: read as nīlapaṭair, source has nīlapadair
+- **25.78**: the compassionate Brahmin of 25.78 to 25.82 is not named, Lomaśa or Anapatyapati
+- **26.42**: "martyenaiva" does not construe, sense given from the context
+- **26.45+**: read as saphalaṃ, source has sakalaṃ
