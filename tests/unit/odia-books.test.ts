@@ -24,10 +24,18 @@ describe('the two Odia books', () => {
   })
 
   it('places a meaning under a couplet without a number, and stops when one is missing or has no couplet', () => {
-    const blocks = [{ number: '1', lines: ['a'] }, { lines: ['b'] }, { lines: ['c'] }, { number: '2', lines: ['d'] }, { lines: ['end'] }]
-    expect(withNumberedMeanings(blocks, '1 A\n1+2 C\n2 D', 'x').map((block) => block.meaning)).toEqual(['A', undefined, 'C', 'D', undefined])
-    expect(() => withNumberedMeanings(blocks, '1 A', 'x')).toThrow('no meaning for 2;')
-    expect(() => withNumberedMeanings(blocks, '1 A\n2 D\n2+2 E', 'x')).toThrow('no couplet for 2+2')
+    const blocks = [{ number: '1', lines: ['a'] }, { lines: ['b'] }, { lines: ['c'] }, { number: '2', lines: ['d'] }, { prose: true as const, lines: ['end'] }]
+    expect(withNumberedMeanings(blocks, '1 A\n1+1 B\n1+2 C\n2 D', 'x').map((block) => block.meaning)).toEqual(['A', 'B', 'C', 'D', undefined])
+    expect(() => withNumberedMeanings(blocks, '1 A\n1+1 B\n2 D', 'x')).toThrow('no meaning for 1+2;')
+    expect(() => withNumberedMeanings(blocks, '1 A\n1+1 B\n1+2 C\n2 D\n2+2 E', 'x')).toThrow('no couplet for 2+2')
+  })
+
+  it('has a meaning for every verse, and the meanings of the opening stand under their own lines', () => {
+    const blocks = [...chapters('odia-bhagabata').flat(), ...chapters('lakshmi-purana').flat()].flatMap((text) => text.trim().split('\n\n'))
+    expect(blocks.filter((block) => !block.startsWith('>') && !/^= ./m.test(block))).toEqual([])
+    const opening = chapters('odia-bhagabata')[0]![0]!.split('\n\n')
+    expect(opening[0]).toMatch(/ବାସୁଦେବାୟ\n= Om, /)
+    expect(opening.find((block) => block.startsWith('ଗୋବିନ୍ଦ ଗୋବିନ୍ଦ ଗୋବିନ୍ଦ'))).toContain('= Govinda, Govinda, Govinda!')
   })
 
   it('has every letter of the source, in order', () => {
