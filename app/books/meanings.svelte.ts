@@ -33,9 +33,6 @@ export async function loadBookMeanings(book: string): Promise<void> {
 /** What has been loaded in the chosen language. It is another object once it has arrived. */
 export const meaningsOf = (book: string): BookMeanings | undefined => loaded[keyOf(book)]
 
-/** The number of a verse, or its place in the chapter where it has none. */
-export const nameOfBlock = ({ number }: { number?: string }, i: number): string => number ?? `x${i}`
-
 /** A verse's meaning in the chosen language, or in English when it is not translated or its English has changed since. */
 export function bookMeaning(book: string, address: string, english: string): { text: string; lang: string } {
   const [of, text] = meaningsOf(book)?.[address] ?? []

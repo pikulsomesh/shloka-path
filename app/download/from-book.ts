@@ -1,5 +1,6 @@
 import { loadChapter } from '../books/load'
-import { bookMeaning, loadBookMeanings, nameOfBlock } from '../books/meanings.svelte'
+import { bookMeaning, loadBookMeanings } from '../books/meanings.svelte'
+import { nameOfBlock } from '../books/name-of-block'
 import type { BookIndex, IndexedChapter, PackedChapter } from '../books/types'
 import { kindName } from '../books/names'
 import { sayAbout, sayName, sayNote } from '../books/words'
@@ -47,7 +48,7 @@ function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, ad
       } else out.push(sanskritLine({ printed: line, easy: line, words: [] }, 'printed', HALVES[countSyllables(line)] ?? 'prose', i === block.lines.length - 1 ? '॥' : '।'))
     }
     if (block.meaning) {
-      out.push({ kind: 'meaning', ...bookMeaning(book, `${address}/${nameOfBlock(block, b)}`, block.meaning) })
+      out.push({ kind: 'meaning', ...bookMeaning(book, `${address}/${nameOfBlock(chapter, b)}`, block.meaning) })
     }
     return out
   })

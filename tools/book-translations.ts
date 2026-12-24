@@ -5,6 +5,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import type { BookMeanings } from '../app/books/meanings.svelte.ts'
+import { nameOfBlock } from '../app/books/name-of-block.ts'
 import { fingerprint } from '../app/meanings/fingerprint.ts'
 import type { BookInfo } from '../content/books.types.ts'
 import { readChapter } from './books/format.ts'
@@ -17,9 +18,9 @@ export function englishOfBook(book: string): { address: string; sanskrit: string
   const { divisions } = JSON.parse(readFileSync(`${folder}/book.json`, 'utf8')) as BookInfo
   const seen = new Set<string>()
   return divisions.flatMap(({ id: division, chapters }) => chapters.flatMap(({ id: chapter }) =>
-    readChapter(readFileSync(`${folder}/${division}/${chapter}.txt`, 'utf8')).flatMap(({ number, speaker, lines, meaning }, i) => {
+    readChapter(readFileSync(`${folder}/${division}/${chapter}.txt`, 'utf8')).flatMap(({ speaker, lines, meaning }, i, blocks) => {
       if (!meaning) return []
-      const address = `${division}/${chapter}/${number ?? `x${i}`}`
+      const address = `${division}/${chapter}/${nameOfBlock(blocks, i)}`
       if (seen.has(address)) throw new Error(`Two verses at ${book}/${address}`)
       seen.add(address)
       return [{ address, sanskrit: [speaker, ...lines].filter(Boolean).join(' / '), english: meaning }]
