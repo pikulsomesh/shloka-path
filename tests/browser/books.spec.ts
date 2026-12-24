@@ -133,3 +133,11 @@ pages('a full screen of a long book fits the screen and then stays as it is', as
     }
   }
 })
+
+test('each verse of the Rāmcharitmānas has its own meaning', async ({ page }) => {
+  await page.goto('#/book/ramcharitmanas/sundara/31-40')
+  const blocks = page.locator('.block')
+  await expect(blocks.first()).toBeAttached()
+  await expect(page.locator('.block:not(:has(.meaning))')).toHaveCount(0)
+  expect(await blocks.count()).toBeGreaterThan(40)
+})
