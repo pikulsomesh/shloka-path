@@ -60,13 +60,14 @@ test('missing letters are reported and other marks of the print are taken out', 
   expect(cleanLine('राजेनद््र षट््सु')).toBe('राजेन्द्र षट्सु')
 })
 
-test('five well-known parts have an English meaning for every verse, the same as in the file it was written in', () => {
-  const span = (book: number, first: number, last: number) => Array.from({ length: last - first + 1 }, (_, i) => `${book}/${first + i}`)
-  const wanted = [...span(3, 49, 77), ...span(3, 294, 300), ...span(3, 312, 315), ...span(5, 33, 46)]
-  expect(info.divisions.flatMap(({ id, chapters }) => chapters.filter(({ meanings }) => meanings).map((each) => `${id}/${each.id}`))).toEqual(wanted)
-  for (const where of wanted) {
+test('every verse has an English meaning, the same as in the file it was written in', () => {
+  const chapters = info.divisions.flatMap((division) => division.chapters.map((each) => ({ ...each, where: `${division.id}/${each.id}` })))
+  expect(chapters.filter(({ meanings }) => !meanings).map(({ where }) => where)).toEqual([])
+  const wrong: string[] = []
+  for (const { where } of chapters) {
     const verses = chapter(where).filter(({ prose }) => !prose)
     const rows = readFileSync(new URL(`../../content/sources/mahabharata/meanings/${where.replace('/', '-')}.txt`, import.meta.url), 'utf8').trim().split('\n')
-    expect(verses.map(({ meaning }) => meaning), where).toEqual(rows.map((row) => row.replace(/^\S+ = /, '')))
+    if (verses.length !== rows.length || verses.some(({ meaning }, i) => !meaning || meaning !== rows[i]!.replace(/^\S+ = /, ''))) wrong.push(where)
   }
+  expect(wrong).toEqual([])
 })
