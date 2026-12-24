@@ -5,7 +5,7 @@ import { toDevanagari, toRoman } from '../../app/lib/sanskrit'
 import type { BookInfo } from '../../content/books.types'
 import { readChapter } from '../../tools/books/format'
 import { books } from '../../app/books/list'
-import { packBook } from '../../tools/books/pack'
+import { packBook, packMeanings } from '../../tools/books/pack'
 import { addMeanings } from '../../tools/books/padma-purana'
 
 const root = new URL('../../content/books/', import.meta.url)
@@ -28,6 +28,11 @@ test('chapters are packed into files that stay within one division', () => {
   expect(Object.keys(files)).toEqual(['a-01', 'a-02', 'a-03', 'b-01'])
   expect(Object.keys(files['b-01']!)).toEqual(['b/1', 'b/2', 'b/3'])
   expect(index.divisions[1]!.chapters[2]).toEqual({ id: '3', file: 'b-01', verses: 1 })
+})
+
+test('translated meanings are packed in files that match those of the chapters', () => {
+  const files = { 'a-01': { 'a/1': [], 'a/2': [] }, 'a-02': { 'a/3': [] }, 'b-01': { 'b/1': [] } }
+  expect(packMeanings(files, { 'a/1/1': 'one', 'a/2/x0': 'two', 'b/1/5-2': 'three' })).toEqual({ 'a-01': { 'a/1/1': 'one', 'a/2/x0': 'two' }, 'b-01': { 'b/1/5-2': 'three' } })
 })
 
 test('a part offered by itself is on the list with its own size and address', () => {
