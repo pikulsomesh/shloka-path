@@ -2,7 +2,6 @@
   import type { Word } from '../../content/types'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import { arrow } from '../lib/keys'
-  import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
@@ -15,6 +14,8 @@
   import SanskritLine from './SanskritLine.svelte'
   import SecondLine from './SecondLine.svelte'
   import { direction } from './swipe'
+  import VerseLines from './VerseLines.svelte'
+  import { oneView, verseChoice } from './views'
   import WordDetails from './WordDetails.svelte'
   import WordList from './WordList.svelte'
 
@@ -28,7 +29,7 @@
   const before = $derived(text.verses[at - 1])
   const after = $derived(text.verses[at + 1])
   const title = $derived(verseTitle(verse, text.sections.find(({ verses }) => verses.includes(verse))!))
-  const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
+  const once = $derived(oneView(settings.view))
 
   let picked = $state.raw<{ line: number; words: Word[] } | null>(null)
   let start: Touch | null = null
@@ -63,7 +64,7 @@
   <h1>{title}</h1>
   <span class="tools"><a class="record" href="#/voice/{verse.id}" aria-label="Record this verse in a voice you know">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" /></svg>
-    </a><DisplayButton /></span>
+    </a><DisplayButton view /></span>
 </div>
 <div class="about">
   {#if verse.song}<span class="song">Song {verse.song}</span>{/if}
@@ -73,11 +74,8 @@
 <div class="sides">
   <div class="say">
     <div class="verse">
-      {#if verse.speaker}<SanskritLine line={verse.speaker} {view} metre="prose" /><SecondLine line={verse.speaker} {view} />{/if}
-      {#each verse.lines as line, i (i)}
-        <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => (picked = { line: i, words })} />
-        <SecondLine {line} {view} />
-      {/each}
+      {#if verse.speaker}<SanskritLine line={verse.speaker} view={once} metre="prose" /><SecondLine line={verse.speaker} view={once} />{/if}
+      <VerseLines {verse} view={verseChoice(settings.view)} onpick={(line, words) => (picked = { line, words })} />
     </div>
 
     <nav aria-label="Other verses">

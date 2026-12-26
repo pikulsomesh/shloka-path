@@ -1,6 +1,5 @@
 <script lang="ts">
   import type { Meanings, Verse, Word } from '../../content/types'
-  import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import { settings } from '../lib/settings.svelte'
   import { verseTitle, type Section } from '../lib/text'
@@ -8,7 +7,8 @@
   import { piecesOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import SanskritLine from './SanskritLine.svelte'
-  import SecondLine from './SecondLine.svelte'
+  import VerseLines from './VerseLines.svelte'
+  import { oneView, type VerseChoice } from './views'
   import WordList from './WordList.svelte'
 
   interface Props {
@@ -16,7 +16,7 @@
     section: Section
     /** The id of its text. */
     text: string
-    view: 'easy' | 'printed'
+    view: VerseChoice
     /** The only verse on the page, so there is room for everything about it. */
     alone: boolean
     /** The longer meanings of the text, once they are here. */
@@ -46,11 +46,8 @@
       <h2 id="{verse.id}-title">{title}</h2>
       <span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>
     </header>
-    {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
-    {#each verse.lines as line, i (i)}
-      <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
-      <SecondLine {line} {view} />
-    {/each}
+    {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} view={oneView(view)} metre="prose" /></div>{/if}
+    <VerseLines {verse} {view} {onpick} />
   </div>
 
   {#if withMeaning}

@@ -1,13 +1,16 @@
 import { expect, type Page } from '@playwright/test'
 import { test } from './scroll'
+import { chooseView } from './view'
 
-test('shows a verse in three views', async ({ page }) => {
+test('shows a verse in every view', async ({ page }) => {
   await page.goto('./#/read/text/vsn')
   const verse = page.locator('#vsn-names-1')
   await expect(verse).toContainText('viṣṇur-vaṣaṭ-kāro')
-  await page.getByRole('radio', { name: 'As printed' }).check()
+  await chooseView(page, 'As printed')
   await expect(verse).toContainText('viṣṇurvaṣaṭkāro')
-  await page.getByRole('radio', { name: 'By meaning' }).check()
+  await chooseView(page, 'Both')
+  await expect(verse).toContainText(/viṣṇurvaṣaṭkāro.*viṣṇur-vaṣaṭ-kāro/s)
+  await chooseView(page, 'By meaning')
   await expect(verse).toContainText('bhūta + bhavya + bhavat + prabhuḥ')
   await expect(verse).toContainText('The Lord of the past, present and future')
 })
@@ -78,7 +81,7 @@ test('changing the view keeps the verse where it is', async ({ page }) => {
   await expect(page.locator('#vsn-names-6')).toBeInViewport()
   const before = await topOf(page, 'vsn-names-6')
   for (const name of ['By meaning', 'As printed', 'Easy to say']) {
-    await page.getByRole('radio', { name }).check()
+    await chooseView(page, name)
     await expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), name).toBeLessThanOrEqual(1)
   }
 })

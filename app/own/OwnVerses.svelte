@@ -5,6 +5,7 @@
   import ChantFrom from '../device-voice/ChantFrom.svelte'
   import type { PlayerVerse } from '../player/catalog'
   import Choice from '../lib/Choice.svelte'
+  import { verseChoices, type VerseChoice } from '../reader/views'
   import { show } from '../lib/settings.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
@@ -25,7 +26,7 @@
   let typed = $state('')
   let problem = $state('')
   let removed = $state.raw<{ one: Saved; at: number } | null>(null)
-  let view = $state<'easy' | 'printed'>('easy')
+  let view = $state<VerseChoice>('easy')
   let picked = $state.raw<Word[] | null>(null)
   let result = $state<HTMLElement>()
 
@@ -116,9 +117,9 @@
       {/if}
       {#each reading.notes as note, i (i)}<p class="note">{note}</p>{/each}
       <div class="view">
-        <Choice label="View" hideLabel options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} bind:value={view} />
+        <Choice label="View" hideLabel options={verseChoices} bind:value={view} />
       </div>
-      {#if view === 'easy'}<MarksKey />{/if}
+      {#if view !== 'printed'}<MarksKey />{/if}
       {#each reading.verses as own, i (own.verse.id)}
         <OwnVerse {...own} {view} title={own.verse.number ? `Verse ${own.verse.number}` : ''} onpick={(words) => (picked = words)}><ChantFrom {items} at={i} /></OwnVerse>
       {/each}

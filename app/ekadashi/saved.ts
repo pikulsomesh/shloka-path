@@ -1,6 +1,7 @@
 import { noteChange } from '../lib/local'
+import type { VerseChoice } from '../reader/views'
 
-export type ReadingView = 'easy' | 'printed'
+export type ReadingView = VerseChoice
 /** Whose days to show in the guide and put in a calendar. */
 export type Keeps = 'both' | 'smarta' | 'vaishnava'
 
@@ -32,7 +33,10 @@ export const savedPlace = (): string | null => read(PLACE)
 export const savePlace = (verse: string | null): void => write(PLACE, verse)
 
 /** This page opens as "easy to say" whatever view the main reader is in. */
-export const savedView = (): ReadingView => (read(VIEW) === 'printed' ? 'printed' : 'easy')
+export function savedView(): ReadingView {
+  const saved = read(VIEW)
+  return saved === 'printed' || saved === 'both' ? saved : 'easy'
+}
 export const saveView = (view: ReadingView): void => write(VIEW, view)
 
 export function savedKeeps(): Keeps {

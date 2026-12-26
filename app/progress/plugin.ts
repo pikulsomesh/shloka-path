@@ -7,9 +7,9 @@ import { progress } from './progress.svelte'
 void progress.open()
 
 export default {
-  // The menu's drawing of Practise is a lotus with rays.
+  // The menu's drawing of Practise is a microphone, because the reader speaks there.
   pages: [
-    { route: 'practise', load: () => import('./Practise.svelte'), nav: { label: 'Practise', order: 40, icon: 'M12 19.5C8.6 17 8.4 12.2 12 8.5C15.6 12.2 15.4 17 12 19.5zM8.9 13.2C7.4 12 5.6 11.4 3.5 11.5C4 16 7 19.3 12 19.5M15.1 13.2C16.6 12 18.4 11.4 20.5 11.5C20 16 17 19.3 12 19.5M12 2.8v2.4M6.2 4.6l1.4 2M17.8 4.6l-1.4 2' } },
+    { route: 'practise', load: () => import('./Practise.svelte'), nav: { label: 'Practise', order: 40, icon: 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7' } },
     { route: 'progress', load: () => import('./Reached.svelte'), parent: 'practise' },
   ],
   today: [{ component: Learn, order: 10 }],

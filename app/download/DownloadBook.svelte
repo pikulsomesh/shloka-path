@@ -7,6 +7,7 @@
   import Choice from '../lib/Choice.svelte'
   import ScriptChoice from '../lib/ScriptChoice.svelte'
   import { settings } from '../lib/settings.svelte'
+  import { verseChoice, verseChoices, type VerseChoice } from '../reader/views'
   import { chaptersIn, copyOfBook } from './from-book'
   import { fullSheet } from './paper'
   import SaveFile, { type Order } from './SaveFile.svelte'
@@ -18,6 +19,9 @@
   let part = $state(untrack(() => division))
   let one = $state(untrack(() => chapter))
   let letters = $state<'14' | '18' | '24'>('14')
+  /** Only a book with word breaks has more than one way. */
+  let chosen = $state<VerseChoice>(verseChoice(settings.view))
+  const reading = $derived(index?.breaks ? chosen : 'printed')
   let paper = $state<'full' | 'small'>('full')
 
   async function open() {
@@ -34,8 +38,8 @@
   const wanted = $derived({ ...(part && { division: part }), ...(part && one && { chapter: one }) })
   const count = $derived(index ? chaptersIn(index, wanted).length : 0)
 
-  const order = async (): Promise<Order> => ({ copy: copyOfBook(index!, wanted), letters: Number(letters), paper: paper === 'small' ? 'a5' : fullSheet() })
-  const choices = $derived(JSON.stringify([wanted, letters, paper, settings.script, settings.longMarks, settings.marks]))
+  const order = async (): Promise<Order> => ({ copy: copyOfBook(index!, wanted, reading), letters: Number(letters), paper: paper === 'small' ? 'a5' : fullSheet() })
+  const choices = $derived(JSON.stringify([wanted, reading, letters, paper, settings.script, settings.longMarks, settings.marks]))
 </script>
 
 <p class="back"><a href="#/book/{book.id}">{sayName(book.title)}</a></p>
@@ -65,6 +69,7 @@
       </label>
     {/if}
     <ScriptChoice />
+    {#if index.breaks}<Choice label="Lines" bind:value={chosen} options={verseChoices} />{/if}
     <Choice label="Letters on paper" bind:value={letters} options={[{ value: '14', label: 'Medium' }, { value: '18', label: 'Large' }, { value: '24', label: 'Huge' }]} />
     <Choice label="Page" bind:value={paper} options={[{ value: 'full', label: 'Full sheet' }, { value: 'small', label: 'Small (A5)' }]} />
   </div>

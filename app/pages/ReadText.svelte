@@ -21,6 +21,7 @@
   import PageChoice from '../reader/PageChoice.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import VerseView from '../reader/VerseView.svelte'
+  import { allChoices } from '../reader/views'
   import WordDetails from '../reader/WordDetails.svelte'
 
   /** "text" and the id of a text, a verse id, or a verse id and a name number. */
@@ -47,14 +48,10 @@
 
   let picked = $state.raw<{ verse: Verse; line: number; words: Word[] } | null>(null)
 
-  const views = [
-    { value: 'easy' as const, label: 'Easy to say' },
-    { value: 'printed' as const, label: 'As printed' },
-    { value: 'meaning' as const, label: 'By meaning' },
-  ]
-
   /** Room for a second column. The same width is in the styles below. */
   const wide = new MediaQuery('(min-width: 68rem)')
+  /** Too narrow for the four choices beside the buttons, so they fold into a list. The bar stays one row high. */
+  const narrow = new MediaQuery('(max-width: 30rem)')
   let side: HTMLElement
 
   function pick(verse: Verse, line: number, words: Word[]) {
@@ -160,11 +157,15 @@
 </div>
 
 <div class="text">
-{#if settings.view === 'easy'}<MarksKey />{/if}
+{#if settings.view === 'easy' || settings.view === 'both'}<MarksKey />{/if}
 
 <div class="views" bind:this={row} bind:offsetHeight={bar}>
   <div class="row">
-    <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
+    {#if narrow.current}
+      <select aria-label="View" bind:value={() => settings.view, changeView}>
+        {#each allChoices as { value, label } (value)}<option {value}>{label}</option>{/each}
+      </select>
+    {:else}<Choice label="View" hideLabel options={allChoices} bind:value={() => settings.view, changeView} />{/if}
     <span class="tools">
       <AaButton />
       <DisplayButton>{#snippet page()}<PageChoice />{/snippet}</DisplayButton>
@@ -203,16 +204,15 @@
   h2 { margin-bottom: 0.75rem; }
   .song { margin: 1.5rem 0 0.5rem; color: var(--accent); font: 600 1.1rem var(--ui); }
   .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
-  .row { display: flex; align-items: center; justify-content: space-between; }
-  /* The three choices and the button share one row, down to a small phone with wide letters. */
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+  /* The choices share a row with the buttons where there is room. On a phone they are a list. */
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
   /* The outer screen of a folding phone. */
   @media (max-width: 21.5rem) {
     .row { margin: 0 -0.5rem; }
-    .row :global(.options span) { padding: 0 0.2rem; font-size: 0.7rem; }
     .tools :global(button) { min-width: 2rem; }
   }
-  .tools { display: flex; flex: none; }
+  .tools { display: flex; flex: none; margin-left: auto; }
   .tools > :global(.aa) { min-width: 2.25rem; }
   @media (min-width: 68rem) {
     .columns { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 21rem; column-gap: 2.5rem; }

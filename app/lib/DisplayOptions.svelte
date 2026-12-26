@@ -4,18 +4,21 @@
   import Choice from './Choice.svelte'
   import ScriptChoice from './ScriptChoice.svelte'
   import { displayPanels } from './plugins'
+  import { verseChoice, verseChoices } from '../reader/views'
   import { settings } from './settings.svelte'
 
   /** The choices about reading, in Settings and in the panel of every reading page. */
   interface Props {
     /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
     sanskrit?: boolean
+    /** Offers how verses are written, which most reading pages show above the verse. */
+    view?: boolean
     /** Choices of a reading page alone, before the others. */
     page?: Snippet
     /** Opens "More choices", for a link to one of them. */
     more?: boolean
   }
-  let { sanskrit = true, page, more = false }: Props = $props()
+  let { sanskrit = true, view = false, page, more = false }: Props = $props()
 </script>
 
 <div class="groups">
@@ -32,6 +35,7 @@
   </section>
   <section>
     <h2>Look</h2>
+    {#if view}<Choice label="Lines" bind:value={() => verseChoice(settings.view), (chosen) => (settings.view = chosen)} options={verseChoices} />{/if}
     <Choice
       label="Verse size"
       bind:value={settings.size}

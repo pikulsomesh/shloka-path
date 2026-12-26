@@ -1,3 +1,4 @@
+import { linesOf } from '../books/chant'
 import { loadChapter } from '../books/load'
 import { bookMeaning, loadBookMeanings } from '../books/meanings.svelte'
 import { nameOfBlock } from '../books/name-of-block'
@@ -11,6 +12,7 @@ import { countSyllables } from '../lib/sanskrit'
 import { scripts } from '../lib/scripts'
 import { settings } from '../lib/settings.svelte'
 import { languageName } from '../lib/text-language'
+import { viewsOf, type VerseChoice } from '../reader/views'
 import type { Block, Chapter, Copy } from './copy'
 import { madeOn } from './from-text'
 import { sanskritLine } from './lines'
@@ -30,7 +32,7 @@ function langIn(language: string, written: string): string {
 /** Books do not name their metres, so a line is split in half where its length is that of a known metre. */
 const HALVES: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
 
-function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, file: string, address: string): Block[][] {
+function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, file: string, address: string, reading: VerseChoice): Block[][] {
   return chapter.map((block, b) => {
     const language = block.language ?? bookLanguage
     const out: Block[] = []
@@ -40,12 +42,17 @@ function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, fi
       const text = writeLine(block.speaker, language, settings.script)
       out.push({ kind: 'speaker', lang: langIn(language, text), text })
     }
-    for (const [i, line] of block.lines.entries()) {
-      if (block.prose || language !== 'sa') {
+    if (block.prose || language !== 'sa') {
+      for (const line of block.lines) {
         const text = writeLine(line, language, settings.script)
         const lang = langIn(language, text)
         out.push(block.prose ? { kind: 'prose', lang, text } : { kind: 'line', lang, quarters: [text.split(' ').map((word) => [{ text: word }])] })
-      } else out.push(sanskritLine({ printed: line, easy: line, words: [] }, 'printed', HALVES[countSyllables(line)] ?? 'prose', i === block.lines.length - 1 ? '॥' : '।'))
+      }
+    } else {
+      const lines = linesOf(block)
+      for (const [v, view] of viewsOf(reading, lines).entries())
+        for (const [i, line] of lines.entries())
+          out.push({ ...sanskritLine(line, view, HALVES[countSyllables(line.printed)] ?? 'prose', i === lines.length - 1 ? '॥' : '।'), ...(v > 0 && i === 0 && { apart: true }) })
     }
     if (block.meaning) {
       out.push({ kind: 'meaning', ...bookMeaning(book, file, `${address}/${nameOfBlock(chapter, b)}`, block.meaning) })
@@ -65,7 +72,7 @@ export const chaptersIn = (index: BookIndex, { division, chapter }: Part): { gro
     .filter(({ id }) => !division || id === division)
     .flatMap((part) => part.chapters.filter(({ id }) => !chapter || id === chapter).map((chapter) => ({ group: part.title, division: part.id, chapter })))
 
-export function copyOfBook(index: BookIndex, part: Part): Copy {
+export function copyOfBook(index: BookIndex, part: Part, reading: VerseChoice = 'printed'): Copy {
   const language = index.language ?? 'sa'
   const wanted = chaptersIn(index, part)
   const division = part.division && index.divisions.find(({ id }) => id === part.division)?.title
@@ -77,7 +84,7 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
     title: [t`Chapter ${chapter.id}`, chapter.title && sayName(chapter.title)].filter(Boolean).join(': '),
     load: async () => {
       await loadBookMeanings(index.id, chapter.file)
-      const verses = versesOf(await loadChapter(index.id, division, chapter), language, index.id, chapter.file, `${division}/${chapter.id}`)
+      const verses = versesOf(await loadChapter(index.id, division, chapter), language, index.id, chapter.file, `${division}/${chapter.id}`, reading)
       return chapter.note ? [[{ kind: 'note', lang: menuLanguage(), text: sayNote(chapter.note) }], ...verses] : verses
     },
   }))
@@ -87,7 +94,10 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
     language: languageName(language),
     lang: langIn(language, writeLine('', language, settings.script)),
     notesLang: menuLanguage(),
-    notes: language === 'sa' && settings.marks === 'on' ? [t('A line under a letter means a long vowel, held for two beats.')] : [],
+    notes: [
+      ...(reading !== 'printed' ? [t('A hyphen is a place to split a long word. Do not pause there.')] : []),
+      ...(language === 'sa' && settings.marks === 'on' ? [t('A line under a letter means a long vowel, held for two beats.')] : []),
+    ],
     chapters,
     credits: [
       sayAbout(index.edition),

@@ -6,6 +6,7 @@
   import { settings, show } from '../lib/settings.svelte'
   import { texts, verseTitle } from '../lib/text'
   import VerseView from '../reader/VerseView.svelte'
+  import { allChoices } from '../reader/views'
   import WordDetails from '../reader/WordDetails.svelte'
   import { origins } from './origins'
   import { t } from '../lib/labels'
@@ -14,11 +15,6 @@
   let { rest }: { rest: string[] } = $props()
 
   const { sections } = texts.find(({ id }) => id === 'prayers')!
-  const views = [
-    { value: 'easy' as const, label: 'Easy to say' },
-    { value: 'printed' as const, label: 'As printed' },
-    { value: 'meaning' as const, label: 'By meaning' },
-  ]
 
   let picked = $state.raw<{ verse: Verse; line: number; words: Word[] } | null>(null)
 
@@ -39,7 +35,7 @@
 </nav>
 
 <div class="row">
-  <Choice label="View" hideLabel options={views} bind:value={settings.view} />
+  <Choice label="View" hideLabel options={allChoices} bind:value={settings.view} />
   <span class="tools"><DisplayButton /></span>
 </div>
 
@@ -70,10 +66,10 @@
 
 <style>
   nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0; padding: 0; list-style: none; }
-  /* The three choices and the buttons share one row, as on Read. */
-  .row { display: flex; align-items: center; justify-content: space-between; }
+  /* The choices and the button share one row where there is room, as on Read. */
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
-  .tools { display: flex; flex: none; }
+  .tools { display: flex; flex: none; margin-left: auto; }
   h2 { margin-bottom: 0.75rem; scroll-margin-top: 1rem; }
   details { max-width: 40rem; margin-bottom: 1rem; }
   summary { min-height: 2.75rem; padding: 0.6rem 0; color: var(--accent); cursor: pointer; }

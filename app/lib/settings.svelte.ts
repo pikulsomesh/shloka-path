@@ -5,7 +5,8 @@ import { scripts, toScript, type Script } from './scripts'
 import { hasTones, romanTones, withoutTones } from './tones'
 
 export const choices = {
-  view: ['printed', 'easy', 'meaning'],
+  /** How a verse is written. "both" is as printed, with the easy pieces below it. */
+  view: ['printed', 'easy', 'both', 'meaning'],
   script: Object.keys(scripts) as Script[],
   meanings: Object.keys(languages) as Language[],
   /** Whether menus and buttons are in that language too, where they have been translated. */

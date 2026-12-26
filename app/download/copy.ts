@@ -13,7 +13,7 @@ export type Word = Piece[]
 
 export type Block =
   /** A line of the text. Each group of words is a quarter of the verse, which stays on one row where it fits. */
-  | { kind: 'line'; lang: string; quarters: Word[][]; end?: string }
+  | { kind: 'line'; lang: string; quarters: Word[][]; end?: string; /** The verse starts again here, written in another way. */ apart?: boolean }
   | { kind: 'number' | 'speaker' | 'second' | 'prose' | 'meaning' | 'note'; lang: string; text: string }
   /** One word and what it means. */
   | { kind: 'word'; lang: string; number?: string; word: string; meaning: string; meaningLang: string }

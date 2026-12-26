@@ -36,7 +36,7 @@ function write(block: Block): string {
     const end = q === block.quarters.length - 1 && block.end ? `\u00a0${block.end}` : ''
     return `<span class="quarter">${text}${end}</span>`
   })
-  return `<p class="line" ${says(block.lang)}>${quarters.join(' ')}</p>`
+  return `<p class="line${block.apart ? ' apart' : ''}" ${says(block.lang)}>${quarters.join(' ')}</p>`
 }
 
 const style = (families: string[]): string => `${families
@@ -48,6 +48,7 @@ h2 { font-size: 1.35em; font-weight: normal; line-height: 1.4; }
 p { margin: 0.4em 0; }
 .verse { margin: 0 0 1.2em; page-break-inside: avoid; break-inside: avoid; }
 .line { font-size: 1.2em; line-height: 1.75; margin: 0; padding-left: 1em; text-indent: -1em; text-align: left; }
+.apart { margin-top: 0.7em; }
 .quarter { display: inline-block; text-indent: 0; margin-right: 0.3em; }
 .gap { font-weight: bold; }
 .long { text-decoration: underline; }

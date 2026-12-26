@@ -4,11 +4,11 @@
   import { keepScreenOn } from '../ekadashi/wake-lock'
   import AaButton from '../lib/AaButton.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
-  import { dandaAfter } from '../lib/metre'
   import { settings } from '../lib/settings.svelte'
   import { verseTitle, type Text } from '../lib/text'
   import SanskritLine from '../reader/SanskritLine.svelte'
-  import SecondLine from '../reader/SecondLine.svelte'
+  import VerseLines from '../reader/VerseLines.svelte'
+  import { oneView, verseChoice } from '../reader/views'
 
   /** Some verses of a text to read aloud, on a page without the menu. The verses must not change while they are read. */
   let { text, verses, heading, close, children }: {
@@ -22,7 +22,6 @@
     children: Snippet
   } = $props()
 
-  const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
   const sections = $derived(
     text.sections
       .map((section) => ({ section, verses: section.verses.filter((verse) => verses.includes(verse)) }))
@@ -33,18 +32,15 @@
 </script>
 
 <div class="page">
-  <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><AaButton /><DisplayButton /></span></div>
+  <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><AaButton /><DisplayButton view /></span></div>
   <h1>{text.title}</h1>
   {#each sections as { section, verses: these } (section.id)}
     {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
     {#each these as verse (verse.id)}
       <article aria-label={verseTitle(verse, section)}>
         {#if verse.number}<p class="number">{verse.number}</p>{/if}
-        {#if verse.speaker}<div class="quiet"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
-        {#each verse.lines as line, i (i)}
-          <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
-          <SecondLine {line} {view} />
-        {/each}
+        {#if verse.speaker}<div class="quiet"><SanskritLine line={verse.speaker} view={oneView(settings.view)} metre="prose" /></div>{/if}
+        <VerseLines {verse} view={verseChoice(settings.view)} />
       </article>
     {/each}
   {/each}
