@@ -12,6 +12,7 @@
   import { arrivedOf } from '../meanings/translations.svelte'
   import Pages from './Pages.svelte'
   import PageVerse from './PageVerse.svelte'
+  import { verseChoices, type VerseChoice } from './views'
   import WordDetails from './WordDetails.svelte'
 
   /** One of the app's texts, read in pages. Read and the full reading both use it. */
@@ -21,7 +22,7 @@
     at?: string | null
     /** A name to explain as soon as the page is open. */
     name?: number
-    view: 'easy' | 'printed'
+    view: VerseChoice
     onturn: (verse: Verse) => void
     close: string
     notice?: Snippet
@@ -96,8 +97,8 @@
   {after}
   redraw={[longer, simple, view, arrivedOf(settings.meanings), arrived]}
 >
-  {#snippet choices()}
-    <Choice label="View" bind:value={view} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} />
+  {#snippet views()}
+    <Choice label="View" hideLabel bind:value={view} options={verseChoices} />
   {/snippet}
   {#snippet item(verse, alone)}
     {#if failed && !verse.lines[0]!.printed}

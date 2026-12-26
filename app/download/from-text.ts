@@ -9,12 +9,14 @@ import { nameOf, type Section, type Text } from '../lib/text'
 import { languages } from '../meanings/languages'
 import { sourceOf, verseSource, type Source } from '../meanings/sources'
 import { translate } from '../meanings/translations.svelte'
+import { oneView, viewsOf, type VerseChoice } from '../reader/views'
 import type { Block, Copy } from './copy'
 import { langOf, sanskritLine } from './lines'
 import { titleInScript } from '../lib/titles'
 
 export interface Choices {
-  reading: 'easy' | 'printed'
+  /** "both" writes each verse as printed, and again in easy pieces. */
+  reading: VerseChoice
   extra: 'none' | 'verse' | 'word'
 }
 
@@ -26,7 +28,7 @@ export const sourceOfText = ({ language, source, licence }: Text): string =>
 /** What a printed or downloaded copy says before the text. The words are the same on paper and in a file. */
 export function notesOn({ reading, extra }: Choices): string[] {
   const marks = [
-    reading === 'easy' && t('A hyphen is a place to split a long word. Do not pause there.'),
+    reading !== 'printed' && t('A hyphen is a place to split a long word. Do not pause there.'),
     settings.marks === 'on' && t('A line under a letter means a long vowel, held for two beats. A shaded letter is a sound that changed because two words meet.'),
   ].filter(Boolean)
   return [
@@ -48,11 +50,13 @@ export function copyOfText(text: Text, sections: Section[], title: string, choic
   function blocks(verse: Verse): Block[] {
     const out: Block[] = []
     if (verse.number) out.push({ kind: 'number', lang: notesLang, text: String(verse.number) })
-    if (verse.speaker) out.push({ kind: 'speaker', lang, text: show(verse.speaker[reading]) })
-    for (const [i, line] of verse.lines.entries()) {
-      out.push(sanskritLine(line, reading, verse.metre, dandaAfter(verse, i)))
-      if (settings.second !== 'none' && settings.second !== settings.script) out.push({ kind: 'second', lang: langOf(settings.second), text: showIn(settings.second, line[reading]) })
-    }
+    if (verse.speaker) out.push({ kind: 'speaker', lang, text: show(verse.speaker[oneView(reading)]) })
+    const views = viewsOf(reading, verse.lines)
+    for (const [v, view] of views.entries())
+      for (const [i, line] of verse.lines.entries()) {
+        out.push({ ...sanskritLine(line, view, verse.metre, dandaAfter(verse, i)), ...(v > 0 && i === 0 && { apart: true }) })
+        if (v === views.length - 1 && settings.second !== 'none' && settings.second !== settings.script) out.push({ kind: 'second', lang: langOf(settings.second), text: showIn(settings.second, line[view]) })
+      }
     if (extra === 'word')
       for (const word of verse.lines.flatMap(({ words }) => words)) {
         const english = nameOf(word)?.meaning ?? word.meaning

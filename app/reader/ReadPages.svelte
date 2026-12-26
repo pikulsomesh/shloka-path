@@ -7,6 +7,7 @@
   import Elsewhere from './Elsewhere.svelte'
   import { keepPlaceIn, KEY as PLACE, lastPlace, placeAt, placeIn, placeInHistory, savePlace } from './place'
   import TextPages from './TextPages.svelte'
+  import { verseChoice } from './views'
 
   /** "text" and the id of a text, a verse id, or a verse id and a name number. */
   let { rest, text }: { rest: string[]; text: Text } = $props()
@@ -37,7 +38,7 @@
   }
 </script>
 
-<TextPages {text} {...moved ?? opening} bind:view={() => (settings.view === 'printed' ? 'printed' : 'easy'), (view) => (settings.view = view)} {onturn} close="#/read">
+<TextPages {text} {...moved ?? opening} bind:view={() => verseChoice(settings.view), (view) => (settings.view = view)} {onturn} close="#/read">
   {#snippet notice()}<Elsewhere key={PLACE} there={() => lastPlace()?.id} here={() => now} show={(id) => (findVerse(id)?.text === text ? (moved = { at: id }) : (location.hash = `#/read/${id}`))} />{/snippet}
   {#snippet finish()}<a class="last" href="#/read">Finish</a>{/snippet}
 </TextPages>

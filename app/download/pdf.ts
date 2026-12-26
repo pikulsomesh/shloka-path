@@ -276,7 +276,7 @@ export async function makePdf(copy: Copy, look: Look, { progress, signal }: Work
       const style = { size, colour: INK, leading: leading(lettersOf(block), 1.55, 1.8), before: 0, after: 0 }
       const groups = block.quarters.map((words) => setter.words(words, size))
       if (block.end) groups.at(-1)?.push(...setter.text(block.end, size).map((chunk) => ({ ...chunk, apart: true })))
-      return { rows: setter.rows(groups, style, room, size), x: 0, before: 0, after: 0 }
+      return { rows: setter.rows(groups, style, room, size), x: 0, before: block.apart ? size * 0.6 : 0, after: 0 }
     }
     if (block.kind === 'word') {
       const style = plain(block.word + block.meaning, 10.5, INK)

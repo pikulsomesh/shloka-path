@@ -68,7 +68,7 @@ test('the menu clears the gesture bar and never changes the length of the page',
   expect(await length()).toBe(before)
 })
 
-for (const [phone, width, height] of [['the outer screen of a folding phone', 323, 792], ['a small phone', 320, 640], ['a low-cost Galaxy', 360, 800]] as const) {
+for (const [phone, width, height] of [['the outer screen of a folding phone', 323, 792], ['a small phone', 320, 640], ['a low-cost Galaxy', 360, 800], ['a phone of the usual width', 412, 850]] as const) {
   test(`everything fits on ${phone}`, async ({ page }) => {
     await page.setViewportSize({ width, height })
     for (const place of pages) {
@@ -77,7 +77,11 @@ for (const [phone, width, height] of [['the outer screen of a folding phone', 32
       expect(await page.evaluate(() => document.documentElement.scrollWidth), place).toBeLessThanOrEqual(width)
     }
     await page.goto('./#/read/text/vsn')
-    const tops = await page.getByRole('radio', { name: /^(Easy to say|As printed|By meaning)$/ }).evaluateAll((choices) => choices.map((choice) => Math.round(choice.parentElement!.getBoundingClientRect().y)))
-    expect(new Set(tops).size).toBe(1)
+    // The choices fold into a list, and share one row with the buttons.
+    const row = page.locator('.views .row')
+    await expect(row.getByRole('combobox', { name: 'View' }).locator('option')).toHaveText(['Easy to say', 'As printed', 'Both', 'By meaning'])
+    expect((await row.boundingBox())!.height).toBeLessThan(60)
+    await row.getByRole('combobox', { name: 'View' }).selectOption('both')
+    await expect(page.locator('#vsn-names-1')).toContainText(/viṣṇurvaṣaṭkāro.*viṣṇur-vaṣaṭ-kāro/s)
   })
 }

@@ -27,6 +27,8 @@
     close: string
     /** The page where any verse can be chosen. */
     list: string
+    /** How the verses are written. It stands above them, because a reader who is stuck on a word looks there and not behind the gear. */
+    views?: Snippet
     /** More choices for the panel behind the gear. */
     choices?: Snippet
     /** In place of the choice of script, for a book that has its own. */
@@ -42,7 +44,7 @@
     /** Anything that changes the height of an item once it is drawn, besides the display choices. */
     redraw?: unknown
   }
-  let { title, items, start, item, place, onturn, close, list, choices, letters = true, sanskrit = true, notice, finish, after, redraw }: Props = $props()
+  let { title, items, start, item, place, onturn, close, list, views, choices, letters = true, sanskrit = true, notice, finish, after, redraw }: Props = $props()
 
   /** More than any screen holds. */
   const MOST = 24
@@ -53,6 +55,7 @@
   let head: HTMLElement
   let foot: HTMLElement
   let page: HTMLElement
+  let above = $state<HTMLElement>()
   let touch: Touch | null = null
 
   const shown = $derived(items.slice(from, to))
@@ -77,7 +80,7 @@
     const below = to >= items.length && end && end !== drawn.at(-1) ? end.getBoundingClientRect().bottom + parseFloat(getComputedStyle(end).marginBottom) - drawn.at(-1)!.getBoundingClientRect().bottom : 0
     // Unlike the height of the window, this one stays the same while a phone's address bar slides away.
     const style = getComputedStyle(page)
-    const room = document.documentElement.clientHeight - head.offsetHeight - foot.offsetHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom)
+    const room = document.documentElement.clientHeight - head.offsetHeight - (above?.offsetHeight ?? 0) - foot.offsetHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom)
     let count = howManyFit(heights, anchor === 'end' ? room - below : room, anchor)
     // The last verse goes onto a page of its own if what stands below it would not fit here.
     if (anchor === 'start' && below && count === heights.length && count > 1) count = Math.min(count, Math.max(howManyFit(heights, room - below, anchor), 1))
@@ -113,7 +116,7 @@
 
   onMount(() => {
     const watch = new ResizeObserver(again)
-    for (const each of [document.documentElement, head, foot]) watch.observe(each, { box: 'border-box' })
+    for (const each of [document.documentElement, head, foot, above]) if (each) watch.observe(each, { box: 'border-box' })
     document.fonts.addEventListener('loadingdone', again)
     window.addEventListener('resize', again)
     return () => {
@@ -157,6 +160,7 @@
     {@render notice?.()}
   </div>
 
+  {#if views}<div class={{ views: true, alone }} bind:this={above}>{@render views()}</div>{/if}
   <div class={{ page: true, alone }} bind:this={page}>
     {#each shown as each, i (each.id)}<div class="item">{@render item(each, alone, i === 0)}</div>{/each}
     {#if to >= items.length}{@render after?.()}{/if}
@@ -200,8 +204,10 @@
     .where { text-align: start; }
     .tools > :global(*:not(.panel)) { min-width: 2.4rem; }
   }
-  .page { flex: 1; width: 100%; max-width: calc(46rem * max(1, var(--scale))); margin: 0 auto; padding: 1rem 1.25rem; }
-  .alone { padding-bottom: 2rem; }
+  .page, .views { width: 100%; max-width: calc(46rem * max(1, var(--scale))); margin: 0 auto; padding: 1rem 1.25rem; }
+  .page { flex: 1; }
+  .views { padding-block: 0.75rem 0; }
+  .page.alone { padding-bottom: 2rem; }
   .item { display: flow-root; }
   .foot { position: sticky; bottom: 0; z-index: 1; background: var(--raised); }
   .read { height: 3px; background: var(--line); }
@@ -214,7 +220,8 @@
   nav .next, nav :global(.last) { border-color: var(--action); background: var(--action); color: var(--on-action); }
   /* A verse alone on a wide screen has its meanings beside it. */
   @media (min-width: 60rem) {
-    .alone { max-width: 72rem; padding: 2rem; }
+    .alone { max-width: 72rem; padding-inline: 2rem; }
+    .page.alone { padding-top: 1.25rem; }
   }
   /* A phone on its side keeps the room for the text. */
   @media (max-height: 24rem) {
@@ -223,7 +230,7 @@
     nav button, nav :global(.last) { min-height: 2.75rem; }
   }
   @media print {
-    .head, .foot { display: none; }
+    .head, .views, .foot { display: none; }
     .book { display: block; }
   }
 </style>

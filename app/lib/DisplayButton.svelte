@@ -9,8 +9,10 @@
     page?: Snippet
     /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
     sanskrit?: boolean
+    /** Offers how verses are written, on a page that does not show that choice itself. */
+    view?: boolean
   }
-  let { page, sanskrit = true }: Props = $props()
+  let { page, sanskrit = true, view = false }: Props = $props()
   let open = $state(false)
   let button: HTMLButtonElement
   let panel: HTMLElement
@@ -34,7 +36,7 @@
 <button bind:this={button} type="button" aria-label="Reading settings" title="Reading settings" aria-expanded={open} aria-controls={id} onclick={() => (open = !open)}>
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d={gear} /></svg>
 </button>
-<div {id} bind:this={panel} class="card panel" hidden={!open}><DisplayOptions {sanskrit} {page} /></div>
+<div {id} bind:this={panel} class="card panel" hidden={!open}><DisplayOptions {sanskrit} {view} {page} /></div>
 
 <style>
   button { display: inline-grid; flex: none; place-items: center; min-width: 2.75rem; height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; }

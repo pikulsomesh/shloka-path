@@ -1,19 +1,21 @@
 <script lang="ts" module>
-  export type Reading = 'easy' | 'printed'
+  import type { VerseChoice } from '../reader/views'
+
+  export type Reading = VerseChoice
   export type Extra = 'none' | 'verse' | 'word'
 </script>
 
 <script lang="ts">
   import { madeOn, notesOn, sourceOfText } from '../download/from-text'
   import type { Meanings, Verse } from '../../content/types'
-  import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
   import type { Section, Text } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
   import { verseSource } from '../meanings/sources'
   import WordMeaning from '../meanings/WordMeaning.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
-  import SecondLine from '../reader/SecondLine.svelte'
+  import VerseLines from '../reader/VerseLines.svelte'
+  import { oneView } from '../reader/views'
 
   interface Props {
     text: Text
@@ -49,11 +51,8 @@
     {#each section.verses as verse (verse.id)}
       <article>
         {#if verse.number}<p class="number">{verse.number}</p>{/if}
-        {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} view={reading} metre="prose" /></div>{/if}
-        {#each verse.lines as line, i (i)}
-          <SanskritLine {line} view={reading} metre={verse.metre} end={dandaAfter(verse, i)} />
-          <SecondLine {line} view={reading} />
-        {/each}
+        {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} view={oneView(reading)} metre="prose" /></div>{/if}
+        <VerseLines {verse} view={reading} />
         {#if extra === 'word'}
           <ul>
             {#each verse.lines as line, i (i)}

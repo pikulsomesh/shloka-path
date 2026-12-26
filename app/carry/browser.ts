@@ -85,7 +85,7 @@ export function writeBrowser(changes: ReadonlyMap<string, string | null>): void 
     } else if (name === 'ekadashiPlace') {
       savePlace(value)
       keys.add(EKADASHI_PLACE)
-    } else if (name === 'ekadashiView' && (value === null || value === 'printed')) {
+    } else if (name === 'ekadashiView' && (value === null || value === 'printed' || value === 'both')) {
       saveView(value ?? 'easy')
       keys.add(VIEW)
     } else if (name === 'ekadashiKeeps' && (value === null || value === 'smarta' || value === 'vaishnava')) {
