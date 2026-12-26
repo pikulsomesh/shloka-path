@@ -1,14 +1,13 @@
 <script lang="ts">
   import type { Verse, Word } from '../../content/types'
-  import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
   import Meaning from '../meanings/Meaning.svelte'
   import { piecesOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import Commentary from './Commentary.svelte'
-  import SanskritLine from './SanskritLine.svelte'
-  import SecondLine from './SecondLine.svelte'
+  import VerseLines from './VerseLines.svelte'
+  import { viewsOf } from './views'
   import WordList from './WordList.svelte'
 
   interface Props {
@@ -22,21 +21,18 @@
   const below = versePanels.filter(({ place }) => place === 'below')
 </script>
 
-<article id={verse.id} style:--lines={verse.lines.length} data-script={settings.script} aria-labelledby="{verse.id}-title">
+<article id={verse.id} style:--lines={verse.lines.length * (settings.view === 'both' ? viewsOf('both', verse.lines).length : 1)} data-script={settings.script} aria-labelledby="{verse.id}-title">
   <header>
     <h3 id="{verse.id}-title"><a class="go" href="#/verse/{verse.id}">{title}</a></h3>
     {#if beside.length > 0}<span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>{/if}
   </header>
 
   <div class="text">
-    {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
+    {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' || settings.view === 'both' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
     {#if settings.view === 'meaning'}
       <WordList {verse} {onpick} />
     {:else}
-      {#each verse.lines as line, i (i)}
-        <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
-        <SecondLine {line} view={settings.view} />
-      {/each}
+      <VerseLines {verse} view={settings.view} {onpick} />
     {/if}
   </div>
   {#if verse.meaning}<p class="meaning"><Meaning source={verseSource(verse)} english={verse.meaning} /></p>{/if}
@@ -72,7 +68,7 @@
   .meaning { display: block; color: var(--muted); }
   /* A tablet held upright shows the meaning beside the verse, whose quarters then each have a row of their own. */
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) and (max-width: 67.99rem) {
-    article:has(> .meaning):has(> .text > :global(.line)) { --quarter: block; --line-size: 1.65rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2rem; }
+    article:has(> .meaning):has(> .text :global(.line)) { --quarter: block; --line-size: 1.65rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2rem; }
     article > :global(*) { grid-column: 1 / -1; }
     article > .text { grid-column: 1; }
     article > .meaning { grid-column: 2; margin: 0.6rem 0 0; }

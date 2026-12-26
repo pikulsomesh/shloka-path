@@ -16,6 +16,7 @@
   import Translated from '../meanings/Translated.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import { allChoices, viewsOf, type OneView } from '../reader/views'
   import { linesOf, recordedIn } from './chant'
   import { detailedAt } from './detailed'
   import type { BookEntry } from './list'
@@ -199,6 +200,10 @@
   <Choice label="Tone marks" bind:value={settings.tones} options={[{ value: 'on', label: 'Show' }, { value: 'off', label: 'Hide' }]} />
 {/snippet}
 
+{#snippet views()}
+  <div class="four"><Choice label="View" hideLabel bind:value={settings.view} options={allChoices} /></div>
+{/snippet}
+
 {#snippet aboutTones()}
   {#if toned && settings.tones === 'on'}<p class="key">A line below a letter means a low tone. One line above means a raised or falling tone, and two lines a long one. Learn the tones from a teacher: these marks are only a reminder. While they are shown, long vowels are not underlined.</p>{/if}
 {/snippet}
@@ -211,16 +216,19 @@
         {#if block.kind !== blocks?.[i - 1]?.kind}<h2>{sayName(block.kind!)}</h2>{/if}
       {:else if block.kind}<p class="speaker">{#if sanskrit && bookLanguage !== 'sa'}{kindName(block.kind)}, in Sanskrit{:else}{kindName(block.kind)}{/if}</p>{/if}
       {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{language === 'or' ? letters.show(block.speaker) : writeLine(block.speaker, language, settings.script)}</p>{/if}
+      {#each sanskrit ? viewsOf(settings.view === 'meaning' ? 'printed' : settings.view, linesOf(block)) : ['printed' as OneView] as view, v (view)}
+      {#if v > 0}<div class="again"></div>{/if}
       {#each block.lines as line, l (l)}
       {#if sanskrit}
           {const breaks = $derived(block.breaks?.[l])}
-          <SanskritLine line={linesOf(block)[l]!} view={settings.view === 'easy' ? 'easy' : 'printed'} metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+          <SanskritLine line={linesOf(block)[l]!} {view} metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
           {#if breaks && settings.view === 'meaning'}<p class="words" lang="sa">{breaks.words.split(' ').map((word) => word.split('+').map((part) => show(part)).join(' + ')).join(' · ')}</p>{/if}
         {:else if language === 'or'}
           <p class="plain" lang={letters.lang}>{letters.show(line)}{block.prose ? '' : l === block.lines.length - 1 ? ' ॥' : ' ।'}</p>
         {:else}
           <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
         {/if}
+      {/each}
       {/each}
       {#if placeOf.has(i)}<ChantFrom items={chanted} at={placeOf.get(i)!} />{/if}
       {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
@@ -232,7 +240,7 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id, here.entry.file)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id, here.entry.file)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'} views={divided ? views : undefined}>
     {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<OdiaLettersButton />{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
@@ -257,6 +265,7 @@
 {:else}
   {@render intro(here.entry)}
   <div class="tools">{@render script()}<DisplayButton sanskrit={bookLanguage === 'sa'} /></div>
+  {#if divided}{@render views()}{/if}
   {#if toned}{@render tones()}{@render aboutTones()}{/if}
 
   <div class={{ text: true, odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>
@@ -280,6 +289,9 @@
   .plain { max-width: none; font-family: var(--script); margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; overflow-wrap: anywhere; }
   /* Both halves of a short couplet share a row where they fit, as they are printed. */
   .odia .plain { display: inline-block; margin-right: 0.6em; font-family: var(--script); }
+  /* On one row down to a small phone. */
+  .four :global(.options span) { padding: 0 clamp(0.25rem, 1.8vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
+  .again { margin: 0.9rem 0; border-top: 1px dashed var(--line); }
   .words { max-width: none; margin: 0 0 0.75em; color: var(--muted); font: calc(1.1rem * var(--scale))/1.6 var(--script); }
   .plain span { display: inline-block; }
   .prose { color: var(--muted); }

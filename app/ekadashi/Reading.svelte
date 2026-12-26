@@ -4,7 +4,6 @@
   import AaButton from '../lib/AaButton.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import { stepVerse } from '../lib/keys'
-  import { dandaAfter } from '../lib/metre'
   import { holdInView } from '../lib/scroll'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
@@ -13,7 +12,8 @@
   import PageChoice from '../reader/PageChoice.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
-  import SecondLine from '../reader/SecondLine.svelte'
+  import VerseLines from '../reader/VerseLines.svelte'
+  import { oneView, verseChoices, viewsOf } from '../reader/views'
   import { cameFrom } from './came-from'
   import { CLOSING, PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
@@ -203,7 +203,7 @@
         <DisplayButton>
           {#snippet page()}
             <PageChoice />
-            <Choice label="View" options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} bind:value={view} />
+            <Choice label="View" options={verseChoices} bind:value={view} />
           {/snippet}
         </DisplayButton>
       </span>
@@ -224,13 +224,10 @@
   {#each text.sections as section (section.id)}
     <h2>{section.title}</h2>
     {#each section.verses as verse (verse.id)}
-      <article id={verse.id} style:--lines={verse.lines.length} aria-label={verseTitle(verse, section)}>
+      <article id={verse.id} style:--lines={verse.lines.length * viewsOf(view, verse.lines).length} aria-label={verseTitle(verse, section)}>
         {#if verse.number}<p class="note">{verse.number}</p>{/if}
-        {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
-        {#each verse.lines as line, i (i)}
-          <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
-          <SecondLine {line} {view} />
-        {/each}
+        {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} view={oneView(view)} metre="prose" /></div>{/if}
+        <VerseLines {verse} {view} />
       </article>
     {/each}
   {/each}

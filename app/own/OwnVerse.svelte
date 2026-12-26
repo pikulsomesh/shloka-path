@@ -1,14 +1,15 @@
 <script lang="ts">
   import type { Snippet } from 'svelte'
   import type { Verse, Word } from '../../content/types'
-  import { dandaAfter } from '../lib/metre'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import VerseLines from '../reader/VerseLines.svelte'
+  import { oneView, type VerseChoice } from '../reader/views'
   import type { MetreCheck } from './read-verse'
 
   interface Props {
     verse: Verse
     metre: MetreCheck
-    view: 'easy' | 'printed'
+    view: VerseChoice
     title: string
     onpick: (words: Word[]) => void
     /** Below the Sanskrit. */
@@ -19,10 +20,8 @@
 
 <article>
   {#if title}<h2>{title}</h2>{/if}
-  {#if verse.speaker}<SanskritLine line={verse.speaker} {view} metre="prose" {onpick} />{/if}
-  {#each verse.lines as line, i (i)}
-    <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i) || undefined} {onpick} />
-  {/each}
+  {#if verse.speaker}<SanskritLine line={verse.speaker} view={oneView(view)} metre="prose" {onpick} />{/if}
+  <VerseLines {verse} {view} second={false} onpick={(_, words) => onpick(words)} />
   {@render children()}
   {#if !metre.name}
     <p class="metre">Metre: not recognised. It may be prose, a rare metre, or a verse with a letter missing.</p>

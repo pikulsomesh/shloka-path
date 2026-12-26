@@ -9,6 +9,7 @@
   import { meaningsOf } from '../lib/meanings'
   import { scripts } from '../lib/scripts'
   import { settings } from '../lib/settings.svelte'
+  import { verseChoice, verseChoices } from '../reader/views'
   import { texts } from '../lib/text'
   import LanguageChoice from '../meanings/LanguageChoice.svelte'
   import { menuLanguage } from '../lib/language.svelte'
@@ -26,7 +27,7 @@
   let part = $derived(text && 'all')
   const sections = $derived(part === 'all' ? text.sections : text.sections.filter(({ id }) => id === part))
 
-  let reading = $state<Reading>(settings.view === 'printed' ? 'printed' : 'easy')
+  let reading = $state<Reading>(verseChoice(settings.view))
   let letters = $state<'14' | '18' | '24'>('14')
   let extra = $state<Extra>('none')
   let paper = $state<'full' | 'small'>('full')
@@ -116,7 +117,7 @@
       </label>
     {/if}
     <ScriptChoice />
-    <Choice label="Lines" bind:value={reading} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} />
+    <Choice label="Lines" bind:value={reading} options={verseChoices} />
     <Choice label="Letters on paper" bind:value={letters} options={[{ value: '14', label: 'Medium' }, { value: '18', label: 'Large' }, { value: '24', label: 'Huge' }]} />
     <Choice label="Meanings" bind:value={extra} options={[{ value: 'none', label: 'None' }, { value: 'verse', label: 'Each verse' }, { value: 'word', label: 'Each word' }]} />
     {#if extra !== 'none'}<LanguageChoice />{/if}

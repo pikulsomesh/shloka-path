@@ -25,7 +25,7 @@
   {/each}
 </nav>
 {#if part === ''}
-  <DisplayOptions more={rest[0] === 'marks'} />
+  <DisplayOptions view more={rest[0] === 'marks'} />
   <p class="quiet">These choices are kept on this device, and on your other devices if you sign in.</p>
 {:else}
   <div class="panels">

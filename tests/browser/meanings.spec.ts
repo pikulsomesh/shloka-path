@@ -2,6 +2,7 @@ import { expect, type Page } from '@playwright/test'
 import { test as base } from './scroll'
 import AxeBuilder from '@axe-core/playwright'
 import { serveCopy } from './site'
+import { chooseView } from './view'
 
 const test = base.extend<{ site: Awaited<ReturnType<typeof serveCopy>> }>({
   site: async ({}, use) => {
@@ -36,7 +37,7 @@ test('meanings in Odia stand beside Sanskrit in Roman and work offline', async (
   await context.setOffline(true)
   await open()
   const verse = page.locator('#vsn-names-1')
-  await page.getByRole('radio', { name: 'By meaning' }).check()
+  await chooseView(page, 'By meaning')
   await expect(verse).toContainText('ସମଗ୍ର ଜଗତ')
   await expect(verse).toContainText('viśvam')
   await verse.getByText('Meaning and explanation').click()
@@ -81,7 +82,7 @@ test('translated verses pass the accessibility check', async ({ page }) => {
   await page.getByLabel('Language', { exact: true }).selectOption('hi')
   await keepEnglishMenus(page)
   await page.goto('./#/read/vsn-names-1')
-  await page.getByRole('radio', { name: 'By meaning' }).check()
+  await chooseView(page, 'By meaning')
   await expect(page.locator('#vsn-names-1')).toContainText('यह सारा जगत')
   const { violations } = await new AxeBuilder({ page }).include('#vsn-names-1').analyze()
   expect(violations).toEqual([])
