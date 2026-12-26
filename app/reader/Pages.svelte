@@ -1,5 +1,6 @@
 <script lang="ts" generics="T extends { id: string }">
   import { onMount, tick, untrack, type Snippet } from 'svelte'
+  import { MediaQuery } from 'svelte/reactivity'
   import AaButton from '../lib/AaButton.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import { arrow } from '../lib/keys'
@@ -60,6 +61,9 @@
 
   const shown = $derived(items.slice(from, to))
   const alone = $derived(settings.pages !== 'fit')
+  /** Whoever asked for as many verses as fit gets them: on a low screen the choice above them would cost a verse, so it is behind the gear. */
+  const low = new MediaQuery('(max-height: 45rem)')
+  const tight = $derived(!alone && low.current)
 
   /** Draws a page that starts, or ends, with this item. It is measured before the browser paints it. */
   async function lay(index: number, anchor: 'start' | 'end' = 'start') {
@@ -154,13 +158,13 @@
       </div>
       <span class="tools">
         <AaButton {letters} />
-        <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{@render choices?.()}<ShareLink label="Share this page" name={title} />{/snippet}</DisplayButton>
+        <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{#if tight}{@render views?.()}{/if}{@render choices?.()}<ShareLink label="Share this page" name={title} />{/snippet}</DisplayButton>
       </span>
     </div>
     {@render notice?.()}
   </div>
 
-  {#if views}<div class={{ views: true, alone }} bind:this={above}>{@render views()}</div>{/if}
+  {#if views && !tight}<div class={{ views: true, alone }} bind:this={above}>{@render views()}</div>{/if}
   <div class={{ page: true, alone }} bind:this={page}>
     {#each shown as each, i (each.id)}<div class="item">{@render item(each, alone, i === 0)}</div>{/each}
     {#if to >= items.length}{@render after?.()}{/if}

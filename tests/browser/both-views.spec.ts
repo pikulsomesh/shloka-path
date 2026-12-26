@@ -54,3 +54,14 @@ test('the choice is in Settings too, and reaches a book with word breaks and the
   await expect(page.getByRole('group', { name: 'Lines' }).getByRole('radio', { name: 'Both' })).toBeChecked()
   await expect(page.locator('.pages article').nth(1)).toContainText(/garuḍadhvaja.*garuḍa-dhvaja/s)
 })
+
+test('a low screen full of verses keeps its room, and has the choice behind the gear', async ({ page }) => {
+  await page.setViewportSize({ width: 393, height: 659 })
+  await saved(page, { pages: 'fit', withMeaning: 'off' })
+  await page.goto('./#/read/vsn-names-43')
+  await expect(page.locator('#vsn-names-44')).toBeVisible()
+  await expect(both(page)).toBeHidden()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
+  await both(page).check()
+  await expect(page.locator('#vsn-names-43 .again')).toBeAttached()
+})
